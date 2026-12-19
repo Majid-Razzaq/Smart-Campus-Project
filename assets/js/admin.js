@@ -48,7 +48,7 @@
   function redirectIfSignedIn() {
     const session = Api.auth.current();
     if (session && session.role === 'admin') {
-      window.location.replace('dashboard.html');
+      window.location.replace('/student/dashboard');
       return true;
     }
     return false;
@@ -57,7 +57,7 @@
   /* Keeps the sidebar badges (new complaints, unreviewed predictions) current */
   function refreshAdminBadges(session) {
     const counts = Api.navCounts(session);
-    [['complaints', 'complaints.html'], ['ai-management', 'ai-management.html']].forEach(([key, href]) => {
+    [['complaints', '/admin/complaints'], ['ai-management', 'ai-management.html']].forEach(([key, href]) => {
       const link = $(`.nav-item[href="${href}"]`);
       if (!link) return;
       let badge = link.querySelector('.nav-badge');
@@ -92,7 +92,7 @@
     const value = Math.round(score * 100);
     return `
       <li class="similar-item">
-        <div class="min-w-0"><a class="cell-id" href="complaints.html?id=${s.id}">${s.id}</a><p class="similar-title">${esc(s.title)}</p></div>
+        <div class="min-w-0"><a class="cell-id" href="/admin/complaints?id=${s.id}">${s.id}</a><p class="similar-title">${esc(s.title)}</p></div>
         <div class="similar-score"><span class="score-value">${value}%</span><span class="score-label">similarity</span></div>
         <div class="progress-slim"><span class="bar-fill is-violet" data-width="${value}"></span></div>
         <div class="similar-meta">
@@ -186,45 +186,23 @@
       label: 'Complaints by category'
     });
 
-    /* Priority distribution (bar) */
-    const byPriority = Charts.stats.countBy(open, 'aiPriority');
-    Charts.bar('priorityChart', {
-      labels: PRIORITY_ORDER.map(p => UI.priority(p).label),
-      datasets: [{ label: 'Open complaints', data: PRIORITY_ORDER.map(p => byPriority[p] || 0), colors: PRIORITY_ORDER.map(p => Charts.PRIORITY[p]) }],
-      legend: false,
-      label: 'Open complaints by AI-recommended priority'
-    });
-
-    /* Department workload (stacked horizontal bar) */
-    const ranked = departments.slice().sort((a, b) => b.assigned - a.assigned);
-    Charts.bar('workloadChart', {
-      labels: ranked.map(d => d.name),
-      datasets: [
-        { label: 'Open', data: ranked.map(d => d.open), color: Charts.COLORS.amber },
-        { label: 'Resolved', data: ranked.map(d => d.resolved), color: Charts.COLORS.green }
-      ],
-      horizontal: true,
-      stacked: true,
-      label: 'Open and resolved complaints per department'
-    });
-
     /* Recent complaints */
     $('#recentBody').innerHTML = complaints.slice(0, 6).map(c => `
       <tr>
-        <td><a class="cell-id" href="complaints.html?id=${c.id}">${c.id}</a></td>
+        <td><a class="cell-id" href="/admin/complaints?id=${c.id}">${c.id}</a></td>
         <td><div class="cell-user">${UI.avatar(c.studentName, 'sm')}<div class="min-w-0"><strong>${esc(c.studentName)}</strong><span class="cell-sub">${esc(c.studentId)}</span></div></div></td>
         <td><span class="cell-title">${esc(c.title)}</span><span class="cell-sub">${UI.timeAgo(c.createdAt)} · ${esc(c.building)}</span></td>
         <td>${UI.categoryChip(c.category)}</td>
         <td>${UI.priorityBadge(c.aiPriority)}</td>
         <td>${UI.statusBadge(c.status)}</td>
-        <td class="text-end"><a class="btn btn-light btn-sm" href="complaints.html?id=${c.id}">Manage</a></td>
+        <td class="text-end"><a class="btn btn-light btn-sm" href="/admin/complaints?id=${c.id}">Manage</a></td>
       </tr>`).join('');
 
     /* Critical complaints */
     const critical = open.filter(c => c.priority === 'critical').slice(0, 5);
     $('#criticalList').innerHTML = critical.length
       ? critical.map(c => `
-        <li><a class="critical-item" href="complaints.html?id=${c.id}">
+        <li><a class="critical-item" href="/admin/complaints?id=${c.id}">
           <div class="critical-top"><span class="cell-id">${c.id}</span>${UI.statusBadge(c.status)}</div>
           <div class="critical-title">${esc(c.title)}</div>
           <div class="critical-meta">
@@ -235,7 +213,8 @@
         </a></li>`).join('')
       : `<li>${UI.emptyState({ icon: 'fa-shield-halved', title: 'No critical complaints', text: 'All critical issues have been resolved.' })}</li>`;
 
-    /* Department performance */
+    /* Department workload & performance */
+    const ranked = departments.slice().sort((a, b) => b.assigned - a.assigned);
     const perf = $('#deptPerfBody');
     perf.innerHTML = ranked.map(d => {
       const rate = pct(d.resolved, d.assigned);
@@ -243,6 +222,7 @@
         <tr>
           <td><div class="dept-cell"><span class="icon-tile is-sm tone-slate"><i class="fa-solid fa-building"></i></span><div><strong>${esc(d.name)}</strong><span class="dept-code">${esc(d.code)}</span></div></div></td>
           <td class="tabular">${d.assigned}</td>
+          <td class="tabular">${d.open}</td>
           <td class="tabular">${d.resolved}</td>
           <td><div class="perf-cell"><span>${rate}%</span><div class="progress-slim"><span class="bar-fill ${rateTone(rate)}" data-width="${rate}"></span></div></div></td>
           <td class="nowrap">${UI.formatDuration(d.avgHours)}</td>
@@ -459,7 +439,7 @@
         <p class="detail-section-title">Recent complaints</p>
         ${stats.list.length
           ? `<div class="table-wrap"><table class="table-app is-compact"><thead><tr><th>ID</th><th>Complaint</th><th>Status</th><th>Submitted</th></tr></thead><tbody>
-              ${stats.list.slice(0, 5).map(c => `<tr><td><a class="cell-id" href="complaints.html?id=${c.id}">${c.id}</a></td><td><span class="cell-title">${esc(c.title)}</span></td><td>${UI.statusBadge(c.status)}</td><td class="nowrap">${UI.formatDate(c.createdAt)}</td></tr>`).join('')}
+              ${stats.list.slice(0, 5).map(c => `<tr><td><a class="cell-id" href="/admin/complaints?id=${c.id}">${c.id}</a></td><td><span class="cell-title">${esc(c.title)}</span></td><td>${UI.statusBadge(c.status)}</td><td class="nowrap">${UI.formatDate(c.createdAt)}</td></tr>`).join('')}
             </tbody></table></div>`
           : UI.emptyState({ icon: 'fa-clipboard', title: 'No complaints submitted yet' })}`,
       footer: '<button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>'
@@ -909,7 +889,7 @@
         <p class="detail-section-title">Latest assigned complaints</p>
         ${mine.length
           ? `<div class="table-wrap"><table class="table-app is-compact"><thead><tr><th>ID</th><th>Complaint</th><th>Priority</th><th>Status</th></tr></thead><tbody>
-              ${mine.slice(0, 5).map(c => `<tr><td><a class="cell-id" href="complaints.html?id=${c.id}">${c.id}</a></td><td><span class="cell-title">${esc(c.title)}</span></td><td>${UI.priorityBadge(c.priority)}</td><td>${UI.statusBadge(c.status)}</td></tr>`).join('')}
+              ${mine.slice(0, 5).map(c => `<tr><td><a class="cell-id" href="/admin/complaints?id=${c.id}">${c.id}</a></td><td><span class="cell-title">${esc(c.title)}</span></td><td>${UI.priorityBadge(c.priority)}</td><td>${UI.statusBadge(c.status)}</td></tr>`).join('')}
             </tbody></table></div>`
           : UI.emptyState({ icon: 'fa-inbox', title: 'No complaints assigned yet' })}`,
       footer: '<button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>'
@@ -1010,7 +990,7 @@
             : UI.categoryChip(c.category);
         return `
           <tr>
-            <td><a class="cell-id" href="complaints.html?id=${c.id}">${c.id}</a><span class="cell-title mt-1">${esc(c.title)}</span></td>
+            <td><a class="cell-id" href="/admin/complaints?id=${c.id}">${c.id}</a><span class="cell-title mt-1">${esc(c.title)}</span></td>
             <td>${UI.categoryChip(c.aiCategory)}</td>
             <td>${actual}</td>
             <td>${UI.priorityBadge(c.aiPriority)}</td>

@@ -1,0 +1,156 @@
+/* ==========================================================================
+   SmartCampus — Responsive layouts & print (responsive.css)
+   --------------------------------------------------------------------------
+   App-shell breakpoints (sidebar, topbar) live in style.css.
+   This file adapts page layouts. Breakpoints follow Bootstrap 5:
+   ≤1199.98px · ≤991.98px · ≤767.98px · ≤575.98px · print
+   Load it LAST on every page.
+   ========================================================================== */
+
+/* ≤ 1199px — small laptops
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+  .hero-grid { gap: 2.5rem; }
+  .how-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .pipeline { grid-template-columns: repeat(3, 1fr); }
+  .pipeline-step:nth-child(3n)::after { display: none; }
+
+  .filter-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .filter-actions { grid-column: 1 / -1; justify-content: flex-end; }
+  .chroma-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ≤ 991px — tablets
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  /* Auth */
+  .auth-shell { grid-template-columns: 1fr; }
+  .auth-visual { display: none; }
+  .auth-panel { padding: 1.5rem; }
+
+  /* Landing */
+  .landing-links { display: none; }
+  .landing-nav-inner { justify-content: space-between; gap: 1rem; }
+  .hero { padding: 3rem 0; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-media { min-height: 340px; margin: 0 1rem; }
+  .hero-float.is-report { left: -1rem; }
+  .hero-float.is-status { right: -1rem; }
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .portal-grid { grid-template-columns: 1fr; }
+  .landing-section { padding: 3.5rem 0; }
+  .section-head { margin-bottom: 2.25rem; }
+
+  /* Student */
+  .sticky-side { position: static; }
+  .track-columns { grid-template-columns: 1fr; }
+  .ai-result-grid { grid-template-columns: repeat(2, 1fr); }
+  .ai-result-card.is-department { grid-column: 1 / -1; }
+
+  /* Admin */
+  .complaint-detail { grid-template-columns: 1fr; }
+  .complaint-detail-side { border-left: 0; border-top: 1px solid var(--sc-border); }
+}
+
+/* ≤ 767px — large phones
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  /* Shared */
+  .panel-header, .panel-body, .panel-footer, .table-footer, .toolbar { padding-left: 1rem; padding-right: 1rem; }
+  .toolbar .search-field { flex-basis: 100%; max-width: none; }
+  .toolbar .form-select { flex: 1 1 140px; min-width: 0; }
+  .table-wrap .table-app { min-width: 720px; }
+  .confidence-wrap { flex-direction: column; align-items: flex-start; }
+
+  /* Landing */
+  .how-grid, .feature-grid { grid-template-columns: 1fr; }
+  .hero-media { margin: 0; }
+  .hero-stats { gap: 1.25rem; }
+  .hero-float.is-status { display: none; }
+  .hero-float.is-report { left: 1rem; right: 1rem; bottom: 1rem; width: auto; }
+
+  /* Student */
+  .form-section { padding: 1.15rem 1rem; }
+  .form-actions { padding: 1rem; }
+  .form-actions-buttons { width: 100%; }
+  .form-actions-buttons .btn { flex: 1; }
+  .choice-grid { grid-template-columns: 1fr; }
+  .ai-result-grid { grid-template-columns: 1fr; }
+  .pipeline { grid-template-columns: 1fr; gap: 1rem; }
+  .pipeline-step:nth-child(3n)::after { display: flex; }
+  .pipeline-step:not(:last-child)::after { top: auto; right: auto; bottom: -.85rem; left: 50%; transform: translateX(-50%) rotate(90deg); }
+  .submit-ai-preview { grid-template-columns: 1fr; }
+  .meta-band, .stepper-wrap, .track-columns { padding-left: 1rem; padding-right: 1rem; }
+
+  /* Admin */
+  .filter-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 1rem; }
+  .preset-row { padding: 0 1rem 1rem; }
+  .mini-stats { grid-template-columns: repeat(2, 1fr); }
+  .complaint-detail-main, .complaint-detail-side { padding: 1.1rem; }
+  .ai-reco-grid { grid-template-columns: 1fr; }
+}
+
+/* ≤ 575px — small phones
+   ========================================================================== */
+@media (max-width: 575.98px) {
+  /* Auth */
+  .auth-panel { padding: 1.25rem 1rem; }
+  .auth-card { padding: 1.75rem 0; }
+  .auth-head h1 { font-size: 1.375rem; }
+  .auth-demo { flex-direction: column; align-items: flex-start; }
+  .auth-row { flex-wrap: wrap; }
+  .auth-switch span { display: none; }
+
+  /* Landing */
+  .landing-cta .btn-light { display: none; }
+  .hero h1 { font-size: 1.85rem; }
+  .hero-actions .btn { flex: 1 1 100%; }
+  .hero-media { min-height: 300px; }
+
+  /* Shared */
+  .stat-value { font-size: 1.5rem; }
+  .page-actions { width: 100%; }
+  .page-actions .btn { flex: 1; }
+  .kv-list { grid-template-columns: 1fr; gap: .1rem; }
+  .kv-list dd { margin-bottom: .55rem; }
+  .prob-row { grid-template-columns: 1fr 44px; }
+  .prob-row .progress-slim { grid-column: 1 / -1; grid-row: 2; }
+  .profile-stats strong { font-size: 1rem; }
+  .settings-row { align-items: flex-start; }
+
+  /* Student */
+  .submit-actions { grid-template-columns: 1fr; }
+  .star-input button { width: 34px; height: 34px; }
+  .ai-picker .form-select { min-width: 0; width: 100%; max-width: none; }
+
+  /* Admin */
+  .filter-bar { grid-template-columns: 1fr; }
+  .chroma-stats { grid-template-columns: 1fr 1fr; }
+  .mapping-row { grid-template-columns: 1fr; gap: .35rem; }
+  .mapping-arrow { display: none; }
+}
+
+/* Print — used by "Print report" on the analytics page
+   ========================================================================== */
+@media print {
+  @page { margin: 14mm; }
+
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #fff; font-size: 10.5pt; }
+
+  .sidebar, .topbar, .sidebar-backdrop, .toast-stack, .skip-link, .app-footer,
+  .page-actions, .toolbar, .table-footer, .no-print, .btn, .btn-icon, .modal, .modal-backdrop { display: none !important; }
+
+  .app-main { margin: 0 !important; }
+  .app-content { max-width: none; padding: 0; }
+  .app-content > * { animation: none !important; }
+  .print-header { display: block !important; margin-bottom: 1rem; padding-bottom: .75rem; border-bottom: 2px solid var(--sc-navy); }
+
+  .panel, .stat-card { box-shadow: none !important; border-color: #CBD5E1; break-inside: avoid; }
+  .row > [class*="col-"] { break-inside: avoid; }
+  .chart-box { height: 230px; }
+  .table-wrap { overflow: visible; }
+  .table-wrap .table-app { min-width: 0 !important; }
+  a { color: inherit; text-decoration: none; }
+}

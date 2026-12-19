@@ -29,38 +29,38 @@
             <p class="page-subtitle">Live picture of campus complaints, AI recommendations and department workload.</p>
           </div>
           <div class="page-actions">
-            <a class="btn btn-light" href="analytics.html"><i class="fa-solid fa-chart-pie"></i>Reports</a>
-            <a class="btn btn-primary" href="complaints.html"><i class="fa-solid fa-clipboard-list"></i>Manage complaints</a>
+            <a class="btn btn-light" href="/admin/analytics"><i class="fa-solid fa-chart-pie"></i>Reports</a>
+            <a class="btn btn-primary" href="/admin/complaints"><i class="fa-solid fa-clipboard-list"></i>Manage complaints</a>
           </div>
         </div>
 
         <section class="stat-grid is-6 mb-3" aria-label="Key figures">
-          <a class="stat-card" href="complaints.html">
+          <a class="stat-card" href="/admin/complaints">
             <div class="stat-head"><p class="stat-label">Total complaints</p><span class="stat-icon tone-blue"><i class="fa-solid fa-clipboard-list"></i></span></div>
             <p class="stat-value" id="statTotal">0</p>
             <p class="stat-meta mb-0" id="statTotalMeta">All time</p>
           </a>
-          <a class="stat-card" href="complaints.html?status=submitted">
+          <a class="stat-card" href="/admin/complaints?status=submitted">
             <div class="stat-head"><p class="stat-label">Pending</p><span class="stat-icon tone-slate"><i class="fa-solid fa-hourglass-half"></i></span></div>
             <p class="stat-value" id="statPending">0</p>
             <p class="stat-meta mb-0" id="statPendingMeta">Submitted or under review</p>
           </a>
-          <a class="stat-card" href="complaints.html?status=in-progress">
+          <a class="stat-card" href="/admin/complaints?status=in-progress">
             <div class="stat-head"><p class="stat-label">In progress</p><span class="stat-icon tone-amber"><i class="fa-solid fa-screwdriver-wrench"></i></span></div>
             <p class="stat-value" id="statProgress">0</p>
             <p class="stat-meta mb-0">Assigned or being fixed</p>
           </a>
-          <a class="stat-card" href="complaints.html?status=resolved">
+          <a class="stat-card" href="/admin/complaints?status=resolved">
             <div class="stat-head"><p class="stat-label">Resolved</p><span class="stat-icon tone-green"><i class="fa-solid fa-circle-check"></i></span></div>
             <p class="stat-value" id="statResolved">0</p>
             <p class="stat-meta mb-0" id="statResolvedMeta">Resolution rate</p>
           </a>
-          <a class="stat-card is-critical" href="complaints.html?priority=critical">
+          <a class="stat-card is-critical" href="/admin/complaints?priority=critical">
             <div class="stat-head"><p class="stat-label">Critical open</p><span class="stat-icon tone-red"><i class="fa-solid fa-circle-exclamation"></i></span></div>
             <p class="stat-value" id="statCritical">0</p>
             <p class="stat-meta mb-0">Need immediate attention</p>
           </a>
-          <a class="stat-card" href="analytics.html">
+          <a class="stat-card" href="/admin/analytics">
             <div class="stat-head"><p class="stat-label">Avg. resolution time</p><span class="stat-icon tone-violet"><i class="fa-regular fa-clock"></i></span></div>
             <p class="stat-value" id="statAvg">—</p>
             <p class="stat-meta mb-0" id="statAvgMeta">From submission to resolution</p>
@@ -103,32 +103,6 @@
         </div>
 
         <div class="row g-3 mb-3">
-          <div class="col-lg-6">
-            <section class="panel h-100">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">Priority distribution</h2>
-                  <p class="panel-subtitle">Open complaints by AI-recommended priority</p>
-                </div>
-              </div>
-              <div class="panel-body"><div class="chart-box is-sm"><canvas id="priorityChart"></canvas></div></div>
-            </section>
-          </div>
-          <div class="col-lg-6">
-            <section class="panel h-100">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">Department workload</h2>
-                  <p class="panel-subtitle">Open and resolved complaints per department</p>
-                </div>
-                <a class="panel-link" href="departments.html">Departments <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-              <div class="panel-body"><div class="chart-box is-sm"><canvas id="workloadChart"></canvas></div></div>
-            </section>
-          </div>
-        </div>
-
-        <div class="row g-3 mb-3">
           <div class="col-xl-8">
             <section class="panel h-100">
               <div class="panel-header">
@@ -136,7 +110,7 @@
                   <h2 class="panel-title">Recent complaints</h2>
                   <p class="panel-subtitle">Latest submissions across all campuses</p>
                 </div>
-                <a class="panel-link" href="complaints.html">View all <i class="fa-solid fa-arrow-right"></i></a>
+                <a class="panel-link" href="/admin/complaints">View all <i class="fa-solid fa-arrow-right"></i></a>
               </div>
               <div class="table-wrap">
                 <table class="table-app">
@@ -157,7 +131,7 @@
                   <h2 class="panel-title"><i class="fa-solid fa-circle-exclamation text-danger"></i>Critical complaints</h2>
                   <p class="panel-subtitle">Open safety-related issues</p>
                 </div>
-                <a class="panel-link" href="complaints.html?priority=critical">All <i class="fa-solid fa-arrow-right"></i></a>
+                <a class="panel-link" href="/admin/complaints?priority=critical">All <i class="fa-solid fa-arrow-right"></i></a>
               </div>
               <div class="panel-body"><ul class="critical-list" id="criticalList"></ul></div>
             </section>
@@ -169,17 +143,18 @@
             <section class="panel h-100">
               <div class="panel-header">
                 <div>
-                  <h2 class="panel-title">Department performance</h2>
-                  <p class="panel-subtitle">Resolution rate and average time to resolve</p>
+                  <h2 class="panel-title">Department workload</h2>
+                  <p class="panel-subtitle">Assigned, open and resolved complaints per department</p>
                 </div>
+                <a class="panel-link" href="/admin/departments">Departments <i class="fa-solid fa-arrow-right"></i></a>
               </div>
               <div class="table-wrap">
                 <table class="table-app">
                   <thead>
-                    <tr><th>Department</th><th>Assigned</th><th>Resolved</th><th>Resolution rate</th><th>Avg. time</th></tr>
+                    <tr><th>Department</th><th>Assigned</th><th>Open</th><th>Resolved</th><th>Resolution rate</th><th>Avg. time</th></tr>
                   </thead>
                   <tbody id="deptPerfBody">
-                    <tr><td colspan="5" class="table-loading"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span>Loading departments…</td></tr>
+                    <tr><td colspan="6" class="table-loading"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span>Loading departments…</td></tr>
                   </tbody>
                 </table>
               </div>

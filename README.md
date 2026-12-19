@@ -26,7 +26,7 @@ An internet connection is required for the CDN libraries, fonts and campus photo
 **Option A — VS Code Live Server (recommended)**
 1. Open the `smart-campus-system` folder in VS Code.
 2. Install the *Live Server* extension.
-3. Right-click `index.html` → **Open with Live Server**.
+3. Right-click `/` → **Open with Live Server**.
 
 **Option B — Python**
 ```bash
@@ -35,7 +35,7 @@ python -m http.server 5500
 ```
 Then open <http://localhost:5500>.
 
-**Option C** — double-click `index.html`. Most features work, but a local server is more reliable.
+**Option C** — double-click `/`. Most features work, but a local server is more reliable.
 
 ### Demo accounts
 
@@ -54,26 +54,26 @@ To restore the original sample data, use **Profile → Demo data → Reset data*
 
 ```
 smart-campus-system/
-├── index.html                  Landing page (portal selection)
+├── /                  Landing page (portal selection)
 ├── README.md
 ├── student/
-│   ├── login.html              Page 1  – Login
-│   ├── register.html           Page 1  – Registration
-│   ├── dashboard.html          Page 2  – Student dashboard
-│   ├── report-problem.html     Page 3  – Report campus problem
-│   ├── ai-analysis.html        Page 4  – AI complaint analysis (sample)
-│   ├── complaint-tracking.html Page 5  – Complaint tracking + timeline
-│   ├── feedback-history.html   Page 6  – History, search, filters, feedback
-│   └── profile.html            Profile, password, notifications
+│   ├── /admin/login              Page 1  – Login
+│   ├── /student/register           Page 1  – Registration
+│   ├── /student/dashboard          Page 2  – Student dashboard
+│   ├── /student/report-problem     Page 3  – Report campus problem
+│   ├── /student/ai-analysis        Page 4  – AI complaint analysis (sample)
+│   ├── /student/complaint-tracking Page 5  – Complaint tracking + timeline
+│   ├── /student/feedback-history   Page 6  – History, search, filters, feedback
+│   └── /student/profile            Profile, password, notifications
 ├── admin/
-│   ├── login.html              Admin login
-│   ├── dashboard.html          Page 7  – Admin dashboard (4 charts)
-│   ├── students.html           Page 8  – Student management
-│   ├── complaints.html         Page 9  – Complaint management
-│   ├── departments.html        Page 10 – Department management
+│   ├── /admin/login              Admin login
+│   ├── /student/dashboard          Page 7  – Admin dashboard (4 charts)
+│   ├── /admin/students           Page 8  – Student management
+│   ├── /admin/complaints         Page 9  – Complaint management
+│   ├── /admin/departments        Page 10 – Department management
 │   ├── ai-management.html      Page 11 – AI classification + ChromaDB (sample)
-│   ├── analytics.html          Page 12 – Reports & analytics, CSV, print
-│   └── profile.html            Profile, password, integrations
+│   ├── /admin/analytics          Page 12 – Reports & analytics, CSV, print
+│   └── /student/profile            Profile, password, integrations
 └── assets/
     ├── css/
     │   ├── style.css           Design tokens, components, layout, auth, landing

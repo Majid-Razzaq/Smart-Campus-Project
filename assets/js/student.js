@@ -46,7 +46,7 @@
   function redirectIfSignedIn() {
     const session = Api.auth.current();
     if (session && session.role === 'student') {
-      window.location.replace('dashboard.html');
+      window.location.replace('/student/dashboard');
       return true;
     }
     return false;
@@ -54,7 +54,7 @@
 
   /* Keeps the "Track Complaints" sidebar badge in sync after changes */
   function refreshTrackBadge(session) {
-    const link = $('.nav-item[href="complaint-tracking.html"]');
+    const link = $('.nav-item[href="/student/complaint-tracking"]');
     if (!link) return;
     const count = Api.navCounts(session)['complaint-tracking'];
     let badge = link.querySelector('.nav-badge');
@@ -126,7 +126,7 @@
       try {
         await Api.auth.register(data);
         Validation.alert(form, 'success', 'Account created. Redirecting you to sign in…');
-        setTimeout(() => { window.location.href = `login.html?registered=${encodeURIComponent(data.email.toLowerCase())}`; }, 800);
+        setTimeout(() => { window.location.href = `/admin/login?registered=${encodeURIComponent(data.email.toLowerCase())}`; }, 800);
       } catch (err) {
         Validation.alert(form, 'error', err.message);
         UI.setLoading(button, false);
@@ -141,17 +141,7 @@
     $('#todayLabel').textContent = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
     $('#welcomeTitle').textContent = `${UI.greeting()}, ${session.name.split(' ')[0]}`;
 
-    const [profile, complaints, notifications] = await Promise.all([
-      Api.auth.profile(session),
-      Api.complaints.list({ studentId: session.userId }),
-      Api.notifications.list(session)
-    ]);
-
-    $('#welcomeChips').innerHTML = [
-      ['fa-id-card', profile.id],
-      ['fa-graduation-cap', profile.department],
-      ['fa-layer-group', `Semester ${profile.semester}`]
-    ].map(([icon, text]) => `<span class="welcome-chip"><i class="fa-solid ${icon}"></i>${esc(text)}</span>`).join('');
+    const complaints = await Api.complaints.list({ studentId: session.userId });
 
     /* Summary cards */
     const count = statuses => complaints.filter(c => statuses.includes(c.status)).length;
@@ -164,50 +154,21 @@
     $('#statTotalMeta').textContent = `${recent} submitted in the last 30 days`;
     if (resolved.length) $('#statResolvedMeta').textContent = `Avg. ${UI.formatDuration(Charts.stats.avgHours(resolved))} to resolve`;
 
-    /* Profile summary */
-    const rate = complaints.length ? Math.round((resolved.length / complaints.length) * 100) : 0;
-    const summary = $('#profileSummary');
-    summary.innerHTML = `
-      <div class="profile-mini">
-        <div class="profile-mini-head">${UI.avatar(profile.name, 'lg')}<div class="min-w-0"><h3>${esc(profile.name)}</h3><p class="truncate">${esc(profile.email)}</p></div></div>
-        <dl class="kv-list">
-          <dt>Student ID</dt><dd>${esc(profile.id)}</dd>
-          <dt>Department</dt><dd>${esc(profile.department)}</dd>
-          <dt>Semester</dt><dd>Semester ${profile.semester}</dd>
-          <dt>Member since</dt><dd>${UI.formatDate(profile.registeredAt)}</dd>
-        </dl>
-        <div>
-          <div class="meter-label"><span>Resolution rate</span><strong>${rate}%</strong></div>
-          <div class="progress-slim"><span class="bar-fill is-green" data-width="${rate}"></span></div>
-        </div>
-      </div>`;
-    UI.hydrate(summary);
-
     /* Recent complaints */
     $('#recentBody').innerHTML = complaints.length
       ? complaints.slice(0, 5).map(c => `
         <tr>
-          <td><a class="cell-id" href="complaint-tracking.html?id=${c.id}">${c.id}</a></td>
+          <td><a class="cell-id" href="/student/complaint-tracking?id=${c.id}">${c.id}</a></td>
           <td><span class="cell-title">${esc(c.title)}</span><span class="cell-sub">${esc(locationOf(c))}</span></td>
           <td>${UI.categoryChip(c.category)}</td>
           <td>${UI.statusBadge(c.status)}</td>
           <td class="nowrap">${UI.formatDate(c.createdAt)}</td>
-          <td class="text-end"><a class="btn btn-light btn-sm" href="complaint-tracking.html?id=${c.id}">Track</a></td>
+          <td class="text-end"><a class="btn btn-light btn-sm" href="/student/complaint-tracking?id=${c.id}">Track</a></td>
         </tr>`).join('')
       : `<tr class="empty-row"><td colspan="6">${UI.emptyState({
         icon: 'fa-clipboard-list', title: 'No complaints yet', text: 'When you report a problem it will appear here.',
-        action: '<a class="btn btn-primary btn-sm" href="report-problem.html"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>'
+        action: '<a class="btn btn-primary btn-sm" href="/student/report-problem"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>'
       })}</td></tr>`;
-
-    /* Status overview chart */
-    Charts.doughnut('statusChart', {
-      labels: Ref.statuses.map(s => s.label),
-      data: Ref.statuses.map(s => complaints.filter(c => c.status === s.id).length),
-      colors: Ref.statuses.map(s => Charts.STATUS[s.id]),
-      center: { value: complaints.length, label: 'complaints' },
-      legendEl: 'statusLegend',
-      label: 'Your complaints by status'
-    });
 
     /* Recent activity (timeline entries across all complaints) */
     const activity = complaints
@@ -219,35 +180,11 @@
         <li class="activity-item">
           <span class="activity-icon tone-${UI.STATUS_TONE[a.status]}"><i class="fa-solid ${UI.status(a.status).icon}"></i></span>
           <div class="min-w-0">
-            <p class="activity-text"><a href="complaint-tracking.html?id=${a.id}">${a.id}</a> · <strong>${UI.status(a.status).label}</strong> — ${esc(a.note)}</p>
+            <p class="activity-text"><a href="/student/complaint-tracking?id=${a.id}">${a.id}</a> · <strong>${UI.status(a.status).label}</strong> — ${esc(a.note)}</p>
             <span class="activity-time">${esc(a.by)} · ${UI.timeAgo(a.at)}</span>
           </div>
         </li>`).join('')
       : `<li>${UI.emptyState({ icon: 'fa-clock-rotate-left', title: 'No activity yet' })}</li>`;
-
-    /* Notifications */
-    const renderNotifications = items => {
-      $('#dashNotifications').innerHTML = items.length
-        ? items.slice(0, 5).map(n => `
-          <li class="activity-item">
-            <span class="activity-icon tone-${UI.STATUS_TONE[n.status] || 'blue'}"><i class="fa-solid ${n.unread ? 'fa-bell' : 'fa-check'}"></i></span>
-            <div class="min-w-0">
-              <p class="activity-text"><a href="complaint-tracking.html?id=${n.id}">${esc(n.title)}</a>${n.unread ? ' <span class="badge-status is-assigned ms-1"><span class="dot"></span>New</span>' : ''}</p>
-              <span class="activity-time">${esc(n.text)} · ${UI.timeAgo(n.at)}</span>
-            </div>
-          </li>`).join('')
-        : `<li>${UI.emptyState({ icon: 'fa-bell-slash', title: 'No notifications', text: 'Status updates from departments will appear here.' })}</li>`;
-    };
-    renderNotifications(notifications);
-
-    $('#dashMarkRead').addEventListener('click', async () => {
-      await Api.notifications.markAllRead('student');
-      const dot = $('[data-notif-count]');
-      if (dot) dot.hidden = true;
-      $$('.notif-item.is-unread').forEach(n => n.classList.remove('is-unread'));
-      renderNotifications(await Api.notifications.list(session));
-      UI.toast('All notifications marked as read.', 'success');
-    });
   }
 
   /* ==================================================================
@@ -346,8 +283,8 @@
           </div>
           <p class="fs-xs text-muted-2 mb-3"><i class="fa-solid fa-flask me-1"></i>Sample AI result — an administrator will review these recommendations.</p>
           <div class="submit-actions">
-            <a class="btn btn-primary" href="ai-analysis.html?id=${c.id}"><i class="fa-solid fa-wand-magic-sparkles"></i>View AI analysis</a>
-            <a class="btn btn-light" href="complaint-tracking.html?id=${c.id}"><i class="fa-solid fa-route"></i>Track complaint</a>
+            <a class="btn btn-primary" href="/student/ai-analysis?id=${c.id}"><i class="fa-solid fa-wand-magic-sparkles"></i>View AI analysis</a>
+            <a class="btn btn-light" href="/student/complaint-tracking?id=${c.id}"><i class="fa-solid fa-route"></i>Track complaint</a>
           </div>
           <button type="button" class="btn btn-link btn-sm mt-3" data-bs-dismiss="modal">Report another problem</button>
         </div>`
@@ -367,7 +304,7 @@
       picker.closest('.ai-picker').hidden = true;
       root.innerHTML = `<section class="panel">${UI.emptyState({
         icon: 'fa-wand-magic-sparkles', title: 'No complaints to analyse', text: 'Submit a complaint to see how the AI system classifies it.',
-        action: '<a class="btn btn-primary btn-sm" href="report-problem.html"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>'
+        action: '<a class="btn btn-primary btn-sm" href="/student/report-problem"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>'
       })}</section>`;
       return;
     }
@@ -565,7 +502,7 @@
     if (!c) {
       el.innerHTML = UI.emptyState({
         icon: 'fa-route', title: 'Nothing to track yet', text: 'Complaints you submit will appear here with live progress.',
-        action: '<a class="btn btn-primary btn-sm" href="report-problem.html"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>'
+        action: '<a class="btn btn-primary btn-sm" href="/student/report-problem"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>'
       });
       return;
     }
@@ -587,7 +524,7 @@
       </div>
       ${c.feedback
         ? `<div class="feedback-given">${UI.stars(c.feedback.rating)}<p>${esc(c.feedback.comment)}</p><small>Your feedback · ${UI.formatDate(c.feedback.at)}</small></div>`
-        : `<a class="btn btn-primary" href="feedback-history.html?feedback=${c.id}"><i class="fa-solid fa-star"></i>Rate this resolution</a>`}`;
+        : `<a class="btn btn-primary" href="/student/feedback-history?feedback=${c.id}"><i class="fa-solid fa-star"></i>Rate this resolution</a>`}`;
 
     el.innerHTML = `
       <div class="panel-header">
@@ -597,7 +534,7 @@
             <h2 class="detail-title">${esc(c.title)}</h2>
             <p class="detail-sub mb-0">${esc(c.campus)} · ${esc(locationOf(c))}</p>
           </div>
-          <div class="detail-badges">${UI.statusBadge(c.status)}<a class="btn btn-light btn-sm" href="ai-analysis.html?id=${c.id}"><i class="fa-solid fa-wand-magic-sparkles"></i>AI analysis</a></div>
+          <div class="detail-badges">${UI.statusBadge(c.status)}<a class="btn btn-light btn-sm" href="/student/ai-analysis?id=${c.id}"><i class="fa-solid fa-wand-magic-sparkles"></i>AI analysis</a></div>
         </div>
       </div>
       <div class="meta-band">
@@ -740,7 +677,7 @@
         ${c.status === 'resolved' ? `<div class="detail-section"><p class="detail-section-title">Resolution</p><div class="resolution-box"><i class="fa-solid fa-circle-check"></i><div><p>${esc(c.resolution || 'Marked as resolved.')}</p></div></div></div>` : ''}
         <div class="detail-section"><p class="detail-section-title">Updates</p>${UI.timeline([...c.timeline].reverse())}</div>
         <div class="detail-section"><p class="detail-section-title">Your feedback</p>${feedbackBlock}</div>`,
-      footer: `<a class="btn btn-light" href="complaint-tracking.html?id=${c.id}"><i class="fa-solid fa-route"></i>Open in tracker</a><button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>`
+      footer: `<a class="btn btn-light" href="/student/complaint-tracking?id=${c.id}"><i class="fa-solid fa-route"></i>Open in tracker</a><button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>`
     });
 
     const rateBtn = m.el.querySelector('[data-open-feedback]');

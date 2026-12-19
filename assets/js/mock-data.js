@@ -223,7 +223,7 @@
     const between = (min, max) => min + rand() * (max - min);
     const departments = JSON.parse(JSON.stringify(DEPARTMENTS));
     const students = buildStudents();
-    const admin = { id: 'ADM-001', name: 'Abdul Majid', email: 'admin@uni.edu.pk', phone: '+92 21 3456 7000', role: 'Campus Operations Administrator', password: 'Admin@123' };
+    const admin = { id: 'ADM-001', name: 'Kamran Haider', email: 'admin@uni.edu.pk', phone: '+92 21 3456 7000', role: 'Campus Operations Administrator', password: 'Admin@123' };
     const categoryIds = Object.keys(TEMPLATES);
     const weightSum = categoryIds.reduce((sum, id) => sum + CATEGORY_WEIGHTS[id], 0);
     const weightedCategory = () => {

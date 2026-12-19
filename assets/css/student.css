@@ -11,90 +11,9 @@
    ========================================================================== */
 
 /* 1. Dashboard
-   ========================================================================== */
-.welcome-card {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  height: 100%;
-  overflow: hidden;
-  border-radius: var(--sc-radius-lg);
-  background: var(--sc-navy);
-  color: #fff;
-  box-shadow: var(--sc-shadow-sm);
-}
-.welcome-body { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: center; padding: 1.6rem 1.75rem; }
-.welcome-eyebrow {
-  display: flex;
-  align-items: center;
-  gap: .45rem;
-  margin-bottom: .5rem;
-  font-size: .75rem;
-  font-weight: 600;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, .65);
-}
-.welcome-title { margin-bottom: .4rem; font-size: 1.5rem; font-weight: 700; letter-spacing: -.022em; color: #fff; }
-.welcome-text { max-width: 460px; margin-bottom: 1rem; font-size: .875rem; color: rgba(255, 255, 255, .75); }
-.welcome-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
-.welcome-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
-  padding: .25rem .6rem;
-  border: 1px solid rgba(255, 255, 255, .14);
-  border-radius: var(--sc-radius-pill);
-  background: rgba(255, 255, 255, .08);
-  font-size: .75rem;
-  font-weight: 500;
-  color: rgba(255, 255, 255, .88);
-}
-.welcome-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
-.welcome-media {
-  position: relative;
-  background-color: var(--sc-navy-700);
-  background-image: url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=80');
-  background-size: cover;
-  background-position: center;
-}
-.welcome-media::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, var(--sc-navy) 0%, rgba(23, 37, 84, .45) 45%, rgba(23, 37, 84, .1) 100%);
-}
-
-.btn-on-dark {
-  --bs-btn-color: #fff;
-  --bs-btn-bg: rgba(255, 255, 255, .08);
-  --bs-btn-border-color: rgba(255, 255, 255, .22);
-  --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: rgba(255, 255, 255, .16);
-  --bs-btn-hover-border-color: rgba(255, 255, 255, .32);
-  --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: rgba(255, 255, 255, .2);
-  --bs-btn-active-border-color: rgba(255, 255, 255, .32);
-}
-.btn-white {
-  --bs-btn-color: var(--sc-navy);
-  --bs-btn-bg: #fff;
-  --bs-btn-border-color: #fff;
-  --bs-btn-hover-color: var(--sc-navy);
-  --bs-btn-hover-bg: var(--sc-blue-50);
-  --bs-btn-hover-border-color: var(--sc-blue-50);
-  --bs-btn-active-color: var(--sc-navy);
-  --bs-btn-active-bg: var(--sc-blue-100);
-  --bs-btn-active-border-color: var(--sc-blue-100);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, .15);
-}
-
-.profile-mini { display: flex; flex-direction: column; gap: 1.1rem; }
-.profile-mini-head { display: flex; align-items: center; gap: .85rem; }
-.profile-mini-head h3 { margin: 0; font-size: .9375rem; font-weight: 600; }
-.profile-mini-head p { margin: 0; font-size: .75rem; color: var(--sc-muted); }
-.meter-label { display: flex; justify-content: space-between; margin-bottom: .4rem; font-size: .75rem; color: var(--sc-muted); }
-.meter-label strong { color: var(--sc-text); font-weight: 600; font-variant-numeric: tabular-nums; }
+   ==========================================================================
+   The dashboard now uses only the shared page-header, stat-card, table and
+   activity-list components from style.css. */
 
 /* 2. Report a problem
    ========================================================================== */

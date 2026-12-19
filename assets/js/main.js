@@ -346,7 +346,7 @@
         await Api.auth.login({ role, identifier: data.identifier, password: data.password, remember: !!data.remember });
         if (data.remember) Api.store.set(rememberKey, data.identifier.trim()); else Api.store.remove(rememberKey);
         Validation.alert(form, 'success', 'Signed in successfully. Redirecting…');
-        setTimeout(() => { window.location.href = 'dashboard.html'; }, 450);
+        setTimeout(() => { window.location.href = '/student/dashboard'; }, 450);
       } catch (err) {
         Validation.alert(form, 'error', err.message);
         setLoading(button, false);
@@ -408,50 +408,50 @@
   const NAV = {
     student: {
       portal: 'Student Portal',
-      home: 'dashboard.html',
+      home: '/student/dashboard',
       roleLabel: s => s.userId,
       searchPlaceholder: 'Search your complaints…',
-      searchHref: 'feedback-history.html',
-      notifHref: id => `complaint-tracking.html?id=${encodeURIComponent(id)}`,
-      notifLink: ['complaint-tracking.html', 'Open complaint tracker'],
+      searchHref: '/student/feedback-history',
+      notifHref: id => `/student/complaint-tracking?id=${encodeURIComponent(id)}`,
+      notifLink: ['/student/complaint-tracking', 'Open complaint tracker'],
       help: `<div class="sidebar-help"><h3><i class="fa-solid fa-shield-halved"></i> Urgent safety issue?</h3><p>For fire, injury or immediate danger, call Campus Security first.</p><a href="tel:+922134567107"><i class="fa-solid fa-phone"></i> 021-3456-7107</a></div>`,
       sections: [
         { label: 'Overview', items: [
-          { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: 'dashboard.html' },
-          { id: 'report-problem', label: 'Report a Problem', icon: 'fa-circle-plus', href: 'report-problem.html' },
-          { id: 'ai-analysis', label: 'AI Analysis', icon: 'fa-wand-magic-sparkles', href: 'ai-analysis.html' },
-          { id: 'complaint-tracking', label: 'Track Complaints', icon: 'fa-route', href: 'complaint-tracking.html' },
-          { id: 'feedback-history', label: 'Feedback & History', icon: 'fa-clock-rotate-left', href: 'feedback-history.html' }
+          { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: '/student/dashboard' },
+          { id: 'report-problem', label: 'Report a Problem', icon: 'fa-circle-plus', href: '/student/report-problem' },
+          { id: 'ai-analysis', label: 'AI Analysis', icon: 'fa-wand-magic-sparkles', href: '/student/ai-analysis' },
+          { id: 'complaint-tracking', label: 'Track Complaints', icon: 'fa-route', href: '/student/complaint-tracking' },
+          { id: 'feedback-history', label: 'Feedback & History', icon: 'fa-clock-rotate-left', href: '/student/feedback-history' }
         ] },
         { label: 'Account', items: [
-          { id: 'profile', label: 'Profile', icon: 'fa-user', href: 'profile.html' },
-          { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: 'login.html', action: 'logout' }
+          { id: 'profile', label: 'Profile', icon: 'fa-user', href: '/student/profile' },
+          { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: '/admin/login', action: 'logout' }
         ] }
       ]
     },
     admin: {
       portal: 'Admin Console',
-      home: 'dashboard.html',
+      home: '/student/dashboard',
       roleLabel: () => 'Administrator',
       searchPlaceholder: 'Search complaints by ID or title…',
-      searchHref: 'complaints.html',
-      notifHref: id => `complaints.html?id=${encodeURIComponent(id)}`,
-      notifLink: ['complaints.html', 'Go to complaint management'],
+      searchHref: '/admin/complaints',
+      notifHref: id => `/admin/complaints?id=${encodeURIComponent(id)}`,
+      notifLink: ['/admin/complaints', 'Go to complaint management'],
       help: `<div class="sidebar-help"><h3><i class="fa-solid fa-flask"></i> Sample AI mode</h3><p>AI results are frontend samples until the Flask service is connected.</p><a href="ai-management.html#chroma">View AI setup <i class="fa-solid fa-arrow-right"></i></a></div>`,
       sections: [
         { label: 'Operations', items: [
-          { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: 'dashboard.html' },
-          { id: 'students', label: 'Students', icon: 'fa-user-graduate', href: 'students.html' },
-          { id: 'complaints', label: 'Complaints', icon: 'fa-clipboard-list', href: 'complaints.html' },
-          { id: 'departments', label: 'Departments', icon: 'fa-building', href: 'departments.html' }
+          { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: '/student/dashboard' },
+          { id: 'students', label: 'Students', icon: 'fa-user-graduate', href: '/admin/students' },
+          { id: 'complaints', label: 'Complaints', icon: 'fa-clipboard-list', href: '/admin/complaints' },
+          { id: 'departments', label: 'Departments', icon: 'fa-building', href: '/admin/departments' }
         ] },
         { label: 'Intelligence', items: [
           { id: 'ai-management', label: 'AI Management', icon: 'fa-brain', href: 'ai-management.html' },
-          { id: 'analytics', label: 'Reports & Analytics', icon: 'fa-chart-pie', href: 'analytics.html' }
+          { id: 'analytics', label: 'Reports & Analytics', icon: 'fa-chart-pie', href: '/admin/analytics' }
         ] },
         { label: 'Account', items: [
-          { id: 'profile', label: 'Profile', icon: 'fa-user-shield', href: 'profile.html' },
-          { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: 'login.html', action: 'logout' }
+          { id: 'profile', label: 'Profile', icon: 'fa-user-shield', href: '/student/profile' },
+          { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: '/admin/login', action: 'logout' }
         ] }
       ]
     }
@@ -479,7 +479,7 @@
       <nav class="sidebar-nav" aria-label="${cfg.portal} navigation">${nav}</nav>
       <div class="sidebar-footer">
         ${cfg.help}
-        <a class="sidebar-user" href="profile.html">${avatar(session.name, 'sm')}<span class="sidebar-user-info"><strong data-user-name>${esc(session.name)}</strong><small>${esc(cfg.roleLabel(session))}</small></span></a>
+        <a class="sidebar-user" href="/student/profile">${avatar(session.name, 'sm')}<span class="sidebar-user-info"><strong data-user-name>${esc(session.name)}</strong><small>${esc(cfg.roleLabel(session))}</small></span></a>
       </div>`;
   }
 
@@ -514,10 +514,10 @@
           </button>
           <ul class="dropdown-menu dropdown-menu-end user-menu">
             <li class="dropdown-header">Signed in as<strong>${esc(session.email)}</strong></li>
-            <li><a class="dropdown-item" href="profile.html"><i class="fa-regular fa-user"></i>Profile</a></li>
-            <li><a class="dropdown-item" href="${layout === 'student' ? 'report-problem.html' : 'complaints.html'}"><i class="fa-solid ${layout === 'student' ? 'fa-circle-plus' : 'fa-clipboard-list'}"></i>${layout === 'student' ? 'Report a problem' : 'Manage complaints'}</a></li>
+            <li><a class="dropdown-item" href="/student/profile"><i class="fa-regular fa-user"></i>Profile</a></li>
+            <li><a class="dropdown-item" href="${layout === 'student' ? '/student/report-problem' : '/admin/complaints'}"><i class="fa-solid ${layout === 'student' ? 'fa-circle-plus' : 'fa-clipboard-list'}"></i>${layout === 'student' ? 'Report a problem' : 'Manage complaints'}</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item text-danger" href="login.html" data-action="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>Log out</a></li>
+            <li><a class="dropdown-item text-danger" href="/admin/login" data-action="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>Log out</a></li>
           </ul>
         </div>
       </div>`;
@@ -609,7 +609,7 @@
     const session = Api.auth.current();
 
     if (layout === 'student' || layout === 'admin') {
-      if (!session || session.role !== layout) { window.location.replace('login.html'); return; }
+      if (!session || session.role !== layout) { window.location.replace('/admin/login'); return; }
       const shell = $('.app-shell');
       shell.classList.add('is-booting');
       $('#sidebar').innerHTML = renderSidebar(layout, page, session);

@@ -22,55 +22,35 @@
       <header class="topbar" id="topbar"></header>
 
       <main class="app-content" id="main-content">
-        <div class="row g-3 mb-3">
-          <div class="col-xl-8">
-            <section class="welcome-card">
-              <div class="welcome-body">
-                <p class="welcome-eyebrow"><i class="fa-regular fa-calendar"></i><span id="todayLabel">Today</span></p>
-                <h1 class="welcome-title" id="welcomeTitle">Welcome back</h1>
-                <p class="welcome-text">Report campus problems, follow their progress and rate how they were resolved — all in one place.</p>
-                <div class="welcome-chips" id="welcomeChips"></div>
-                <div class="welcome-actions">
-                  <a class="btn btn-white" href="report-problem.html"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>
-                  <a class="btn btn-on-dark" href="complaint-tracking.html"><i class="fa-solid fa-route"></i>Track complaints</a>
-                </div>
-              </div>
-              <div class="welcome-media" role="img" aria-label="University library reading area"></div>
-            </section>
+        <div class="page-header">
+          <div>
+            <p class="page-eyebrow"><i class="fa-regular fa-calendar"></i><span id="todayLabel">Today</span></p>
+            <h1 class="page-title" id="welcomeTitle">Welcome back</h1>
+            <p class="page-subtitle">Report campus problems, follow their progress and rate how they were resolved.</p>
           </div>
-          <div class="col-xl-4">
-            <section class="panel h-100">
-              <div class="panel-header">
-                <h2 class="panel-title"><i class="fa-regular fa-id-badge"></i>My profile</h2>
-                <a class="panel-link" href="profile.html">Edit <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-              <div class="panel-body" id="profileSummary">
-                <div class="skeleton skeleton-line mb-3 w-50"></div>
-                <div class="skeleton skeleton-line mb-2"></div>
-                <div class="skeleton skeleton-line mb-2 w-75"></div>
-                <div class="skeleton skeleton-line w-50"></div>
-              </div>
-            </section>
+          <div class="page-actions">
+            <a class="btn btn-light" href="/student/complaint-tracking"><i class="fa-solid fa-route"></i>Track complaints</a>
+            <a class="btn btn-primary" href="/student/report-problem"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>
           </div>
         </div>
 
         <section class="stat-grid mb-3" aria-label="Complaint summary">
-          <a class="stat-card" href="feedback-history.html">
+          <a class="stat-card" href="/student/feedback-history">
             <div class="stat-head"><p class="stat-label">Total complaints</p><span class="stat-icon tone-blue"><i class="fa-solid fa-clipboard-list"></i></span></div>
             <p class="stat-value" id="statTotal">0</p>
             <p class="stat-meta mb-0" id="statTotalMeta">All complaints you have submitted</p>
           </a>
-          <a class="stat-card" href="feedback-history.html?status=pending">
+          <a class="stat-card" href="/student/feedback-history?status=pending">
             <div class="stat-head"><p class="stat-label">Pending</p><span class="stat-icon tone-slate"><i class="fa-solid fa-hourglass-half"></i></span></div>
             <p class="stat-value" id="statPending">0</p>
             <p class="stat-meta mb-0">Submitted or under review</p>
           </a>
-          <a class="stat-card" href="feedback-history.html?status=active">
+          <a class="stat-card" href="/student/feedback-history?status=active">
             <div class="stat-head"><p class="stat-label">In progress</p><span class="stat-icon tone-amber"><i class="fa-solid fa-screwdriver-wrench"></i></span></div>
             <p class="stat-value" id="statProgress">0</p>
             <p class="stat-meta mb-0">Assigned or being fixed</p>
           </a>
-          <a class="stat-card" href="feedback-history.html?status=resolved">
+          <a class="stat-card" href="/student/feedback-history?status=resolved">
             <div class="stat-head"><p class="stat-label">Resolved</p><span class="stat-icon tone-green"><i class="fa-solid fa-circle-check"></i></span></div>
             <p class="stat-value" id="statResolved">0</p>
             <p class="stat-meta mb-0" id="statResolvedMeta">No resolved complaints yet</p>
@@ -85,7 +65,7 @@
                   <h2 class="panel-title">Recent complaints</h2>
                   <p class="panel-subtitle">Your five most recent reports</p>
                 </div>
-                <a class="panel-link" href="feedback-history.html">View all <i class="fa-solid fa-arrow-right"></i></a>
+                <a class="panel-link" href="/student/feedback-history">View all <i class="fa-solid fa-arrow-right"></i></a>
               </div>
               <div class="table-wrap">
                 <table class="table-app">
@@ -103,41 +83,12 @@
             <section class="panel h-100">
               <div class="panel-header">
                 <div>
-                  <h2 class="panel-title">Status overview</h2>
-                  <p class="panel-subtitle">Where your complaints are now</p>
-                </div>
-              </div>
-              <div class="panel-body">
-                <div class="chart-box is-doughnut"><canvas id="statusChart"></canvas></div>
-                <ul id="statusLegend"></ul>
-              </div>
-            </section>
-          </div>
-        </div>
-
-        <div class="row g-3">
-          <div class="col-lg-6">
-            <section class="panel h-100">
-              <div class="panel-header">
-                <div>
                   <h2 class="panel-title">Recent activity</h2>
                   <p class="panel-subtitle">Latest updates on your complaints</p>
                 </div>
-                <a class="panel-link" href="complaint-tracking.html">Tracker <i class="fa-solid fa-arrow-right"></i></a>
+                <a class="panel-link" href="/student/complaint-tracking">Tracker <i class="fa-solid fa-arrow-right"></i></a>
               </div>
               <div class="panel-body"><ul class="activity-list" id="activityList"></ul></div>
-            </section>
-          </div>
-          <div class="col-lg-6">
-            <section class="panel h-100">
-              <div class="panel-header">
-                <div>
-                  <h2 class="panel-title">Notifications</h2>
-                  <p class="panel-subtitle">Status changes from campus departments</p>
-                </div>
-                <button type="button" class="btn btn-ghost btn-sm" id="dashMarkRead"><i class="fa-solid fa-check-double"></i>Mark all read</button>
-              </div>
-              <div class="panel-body"><ul class="activity-list" id="dashNotifications"></ul></div>
             </section>
           </div>
         </div>
@@ -151,7 +102,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
   <script src="../assets/js/mock-data.js"></script>
   <script src="../assets/js/api.js"></script>
   <script src="../assets/js/main.js"></script>

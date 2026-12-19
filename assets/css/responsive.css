@@ -43,8 +43,6 @@
   .section-head { margin-bottom: 2.25rem; }
 
   /* Student */
-  .welcome-card { grid-template-columns: 1fr; }
-  .welcome-media { display: none; }
   .sticky-side { position: static; }
   .track-columns { grid-template-columns: 1fr; }
   .ai-result-grid { grid-template-columns: repeat(2, 1fr); }
@@ -73,7 +71,6 @@
   .hero-float.is-report { left: 1rem; right: 1rem; bottom: 1rem; width: auto; }
 
   /* Student */
-  .welcome-body { padding: 1.35rem; }
   .form-section { padding: 1.15rem 1rem; }
   .form-actions { padding: 1rem; }
   .form-actions-buttons { width: 100%; }
