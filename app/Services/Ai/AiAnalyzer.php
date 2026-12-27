@@ -29,4 +29,12 @@ interface AiAnalyzer
      * @return list<array{complaint: array, score: float}>
      */
     public function similar(string $text, iterable $complaints, int $limit = 3, ?string $excludeId = null): array;
+
+    /**
+     * Register a stored complaint with the AI backend (vector index).
+     * Must never throw: indexing failures may not break complaint submission.
+     *
+     * @param  array{id: string, text: string, category: string, priority: string}  $complaint
+     */
+    public function index(array $complaint): void;
 }

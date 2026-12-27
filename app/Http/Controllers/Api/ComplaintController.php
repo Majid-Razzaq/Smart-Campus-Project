@@ -81,6 +81,14 @@ class ComplaintController extends Controller
             return $complaint;
         });
 
+        $ai->index([
+            'id' => $complaint->id,
+            'text' => $complaint->title.'. '.$complaint->description,
+            'category' => $complaint->category,
+            'priority' => $complaint->priority,
+            'status' => $complaint->status,
+        ]);
+
         return response()->json(new ComplaintResource($complaint->load(ComplaintResource::WITH)), 201);
     }
 

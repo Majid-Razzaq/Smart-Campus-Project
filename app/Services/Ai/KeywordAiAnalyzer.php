@@ -124,6 +124,11 @@ class KeywordAiAnalyzer implements AiAnalyzer
         return $unique;
     }
 
+    public function index(array $complaint): void
+    {
+        // keyword driver searches the database directly; nothing to index
+    }
+
     /** @return list<array{raw: string, stem: string}> */
     private function tokenize(string $text): array
     {

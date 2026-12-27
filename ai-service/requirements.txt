@@ -1,0 +1,5 @@
+flask==3.1.*
+scikit-learn==1.7.*
+pandas==2.3.*
+joblib
+chromadb==1.5.*

@@ -1,0 +1,23 @@
+{
+  "best": "Multinomial Naive Bayes",
+  "results": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.8889,
+      "precision": 0.9106,
+      "recall": 0.8772,
+      "f1": 0.8903
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8889,
+      "precision": 0.9106,
+      "recall": 0.8772,
+      "f1": 0.8903
+    },
+    "Linear SVM": {
+      "accuracy": 0.881,
+      "precision": 0.9058,
+      "recall": 0.8707,
+      "f1": 0.884
+    }
+  }
+}

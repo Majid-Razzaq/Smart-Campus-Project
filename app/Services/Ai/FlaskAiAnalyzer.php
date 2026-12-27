@@ -71,6 +71,11 @@ class FlaskAiAnalyzer implements AiAnalyzer
         return $results;
     }
 
+    public function index(array $complaint): void
+    {
+        rescue(fn () => $this->client()->post('/complaints', $complaint), report: false);
+    }
+
     private function client(): \Illuminate\Http\Client\PendingRequest
     {
         return Http::baseUrl(config('services.ai.url'))

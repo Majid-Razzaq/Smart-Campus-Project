@@ -1,0 +1,631 @@
+text,category,priority
+Flush is broken in the second floor washroom of Library.,plumbing,low
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor. It has been like this since Monday.",maintenance,medium
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. Several classmates have noticed the same issue.",lab,medium
+"Emergency exit of Library is locked with a chain, dangerous in case of fire.",security,critical
+Water is leaking from the ceiling of Seminar Room 5 in Hostel B whenever it rains.,plumbing,high
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It has been like this since Monday.,cleaning,medium
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read. It mostly affects the evening classes.",furniture,low
+Suspicious person loitering near the Engineering Block parking area in the evening.,security,high
+My bicycle was stolen from the stand outside Admin Block.,security,high
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read. It mostly affects the evening classes.",furniture,low
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+The washroom in Science Block has not been cleaned for over a month and is unusable.,cleaning,high
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read. It mostly affects the evening classes.",furniture,low
+Emergency exit door blocked. The emergency exit on the second floor of the Business School is blocked with stacked furniture.,security,critical
+Loud construction noise next to Room 118 makes it impossible to focus in class.,other,medium
+"Chemical bottles in Networking Lab are unlabeled, this is a safety hazard.",lab,critical
+"Bad smell in Room 204 of Business School, it seems a dead rodent is stuck somewhere.",cleaning,high
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. Several classmates have noticed the same issue.,plumbing,medium
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It mostly affects the evening classes.,cleaning,medium
+The staircase railing in Hostel B is loose and unsafe.,maintenance,high
+"Desks in Room 101 have sharp broken edges, a student tore a uniform.",furniture,high
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. This is the second time this month.,maintenance,medium
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing.,furniture,low
+My laptop was stolen from Room 204 in CS Department during the lunch break.,security,critical
+Stray dogs roam near the Admin Block entrance and scare students.,other,high
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. Please fix it before the mid-term exams.,electrical,critical
+The washroom in Admin Block has not been cleaned for since Monday and is unusable.,cleaning,high
+"The parking area near Hostel B is too small, bikes block the walkway.",other,medium
+"Door handle of Room 310 came off completely, the room cannot be locked.",maintenance,medium
+Water cooler near Room 310 is dripping and making the floor slippery.,plumbing,medium
+"Lost my student card somewhere near Engineering Block, need help recovering it.",other,low
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+The university bus on the north route is always two days late.,other,medium
+A pipe burst near Engineering Block and water is spreading to the corridor.,plumbing,critical
+Water cooler near Seminar Room 5 is dripping and making the floor slippery.,plumbing,medium
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. It mostly affects the evening classes.",lab,critical
+No water supply in the washrooms of CS Department since this morning.,plumbing,high
+There is no shaded waiting area near the Library bus stop.,other,low
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. This is the second time this month.,plumbing,medium
+"Notice board information outdated. The notice board outside the Student Center still shows last semester's exam schedule, which is confusing new students. Please fix it before the mid-term exams.",other,low
+Tube lights in Room 101 of CS Department keep flickering during lectures.,electrical,low
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. This is the second time this month.,furniture,low
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. It mostly affects the evening classes.,furniture,low
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. This is the second time this month.,electrical,critical
+The main door of Room 101 in CS Department does not close properly.,maintenance,low
+Sparks coming from the switchboard in Room 101 of Admin Block. It smells like burning plastic.,electrical,critical
+No water supply in the washrooms of Hostel B since this morning.,plumbing,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+"CCTV camera not working at parking area. The CCTV camera covering the motorbike parking area has been off for a week, and two helmets were reported stolen. It mostly affects the evening classes.",security,high
+Garbage piling up near cafeteria. Garbage bags have been left beside the cafeteria entrance for two days and are attracting stray animals. Several classmates have noticed the same issue.,cleaning,medium
+"Dusty classroom after renovation. Room B-301 is covered in dust and paint debris after renovation work, but classes have already resumed there. It has been like this since Monday.",cleaning,low
+My bicycle was stolen from the stand outside Library.,security,high
+The oscilloscope at bench 4 of Digital Logic Lab gives wrong readings.,lab,medium
+The whiteboard in Room 402 of Hostel B is cracked and markers do not erase.,furniture,low
+"Half the computers in Digital Logic Lab do not boot, we cannot complete our assignments.",lab,high
+A window glass in Room 204 of Hostel B is cracked and may shatter.,maintenance,high
+A window glass in Lecture Hall 2 of Science Block is cracked and may shatter.,maintenance,high
+"Half the computers in Networking Lab do not boot, we cannot complete our assignments.",lab,high
+"Bad smell in Room 204 of Hostel B, it seems a dead rodent is stuck somewhere.",cleaning,high
+Broken glass on the floor near Room 204 in Science Block needs urgent cleanup.,cleaning,high
+Stray dogs roam near the Hostel B entrance and scare students.,other,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. This is the second time this month.",it,high
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes. Please fix it before the mid-term exams.,electrical,medium
+"Street lights outside Admin Block are off, the path feels unsafe at night.",security,medium
+"The lock of Room 310 in Library is broken, anyone can enter at night.",security,high
+Sparks coming from the switchboard in Room 402 of CS Department. It smells like burning plastic.,electrical,critical
+Garbage bins outside Library are overflowing and attracting flies.,cleaning,medium
+A group of outsiders was harassing students near the Admin Block gate.,security,critical
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+The air conditioner in Room 204 of CS Department stopped cooling three days ago.,electrical,medium
+Paint is peeling off the walls of Room 101 and falling on desks.,maintenance,low
+"Bad smell in Lecture Hall 2 of Library, it seems a dead rodent is stuck somewhere.",cleaning,high
+Paint is peeling off the walls of Seminar Room 5 and falling on desks.,maintenance,low
+The air conditioner in Computer Lab 1 failed and the servers are overheating.,lab,high
+ATM machine inside Business School has been out of cash for two days.,other,medium
+Ceiling tiles in the 2nd floor corridor are loose and one already fell during a lecture.,maintenance,critical
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. This is the second time this month.,furniture,low
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. Several classmates have noticed the same issue.",electrical,low
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. It mostly affects the evening classes.,maintenance,low
+Flush is broken in the second floor washroom of Hostel B.,plumbing,low
+"Chemical bottles in Computer Lab 1 are unlabeled, this is a safety hazard.",lab,critical
+Photocopy shop near Business School overcharges students for printouts.,other,low
+Broken glass on the floor near Room 118 in Business School needs urgent cleanup.,cleaning,high
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing.,furniture,low
+The whiteboard in Room 204 of Admin Block is cracked and markers do not erase.,furniture,low
+No drinking water dispenser on the top floor of Library.,other,medium
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. This is the second time this month.,it,medium
+"The washroom on the ground floor of Science Block is flooded, water everywhere.",plumbing,high
+The ceiling fan in Seminar Room 5 is not working and the class gets very hot.,electrical,medium
+The prayer room in Admin Block is too small for Friday gatherings.,other,low
+The whiteboard in the 2nd floor corridor is wobbly and about to collapse.,furniture,medium
+"None of the power outlets in Room 101 are working, we cannot charge laptops.",electrical,medium
+"Dusty classroom after renovation. Room B-301 is covered in dust and paint debris after renovation work, but classes have already resumed there. This is the second time this month.",cleaning,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It has been like this since Monday.",it,high
+A light fixture is hanging loose from the ceiling in the 2nd floor corridor and may fall.,electrical,high
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. This is the second time this month.",lab,critical
+The student portal shows a server error when submitting assignments.,it,high
+"None of the power outlets in Lecture Hall 2 are working, we cannot charge laptops.",electrical,medium
+"Street lights outside CS Department are off, the path feels unsafe at night.",security,medium
+The door of the cupboard in Lecture Hall 2 fell off its hinges.,furniture,low
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. It has been like this since Monday.,it,medium
+The CCTV camera near CS Department entrance has been broken for three days.,security,high
+Broken glass on the floor near Room 204 in Business School needs urgent cleanup.,cleaning,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. This is the second time this month.,it,medium
+Windows of Room 402 in Hostel B have not been cleaned in a week.,cleaning,low
+A light fixture is hanging loose from the ceiling in Room 402 and may fall.,electrical,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. Several classmates have noticed the same issue.,it,medium
+The ceiling fan in Room 204 is not working and the class gets very hot.,electrical,medium
+Required software is not installed on the machines in Chemistry Lab.,lab,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Please fix it before the mid-term exams.",it,high
+Sparks coming from the switchboard in Room 101 of CS Department. It smells like burning plastic.,electrical,critical
+Ceiling tiles in Seminar Room 5 are loose and one already fell during a lecture.,maintenance,critical
+No water supply in the washrooms of Business School since this morning.,plumbing,high
+Required software is not installed on the machines in Networking Lab.,lab,medium
+"Chemical bottles in Electronics Lab 2 are unlabeled, this is a safety hazard.",lab,critical
+The elevator in Hostel B has been out of order for three days.,maintenance,high
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures.,furniture,high
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment.",lab,low
+Ceiling tiles in Room 118 are loose and one already fell during a lecture.,maintenance,critical
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap.,cleaning,medium
+The drain in the CS Department washroom is blocked and smells terrible.,plumbing,medium
+"CCTV camera not working at parking area. The CCTV camera covering the motorbike parking area has been off for a week, and two helmets were reported stolen. Please fix it before the mid-term exams.",security,high
+Power supply units at several benches in Electronics Lab 2 are burnt out.,lab,high
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read.",furniture,low
+The notice board outside Room 101 fell off the wall.,maintenance,low
+Required software is not installed on the machines in Physics Lab.,lab,medium
+The washroom in Main Block has not been cleaned for three days and is unusable.,cleaning,high
+The main door of Lecture Hall 2 in Library does not close properly.,maintenance,low
+"CCTV camera not working at parking area. The CCTV camera covering the motorbike parking area has been off for a week, and two helmets were reported stolen. Several classmates have noticed the same issue.",security,critical
+The prayer room in Library is too small for Friday gatherings.,other,low
+"The washroom on the ground floor of Admin Block is flooded, water everywhere.",plumbing,high
+The main door of Seminar Room 5 in Business School does not close properly.,maintenance,low
+A tap in the Science Block washroom has been running continuously for three days.,plumbing,medium
+Broken glass on the floor near Room 101 in Engineering Block needs urgent cleanup.,cleaning,high
+The drain in the Admin Block washroom is blocked and smells terrible.,plumbing,medium
+Photocopy shop near CS Department overcharges students for printouts.,other,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Several classmates have noticed the same issue.",it,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+A light fixture is hanging loose from the ceiling in Lecture Hall 2 and may fall.,electrical,high
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. It mostly affects the evening classes.",lab,medium
+Exposed wiring near the entrance of Main Block. Students can touch it by accident.,electrical,critical
+The cafeteria tables are sticky and dirty every afternoon.,cleaning,medium
+"The projector in Electronics Lab 2 shows a blurred image, demonstrations are impossible.",lab,medium
+"Several chairs in Seminar Room 5 of Engineering Block are broken, students sit on the floor.",furniture,medium
+The university bus on the north route is always over a month late.,other,medium
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. Several classmates have noticed the same issue.,maintenance,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It mostly affects the evening classes.",it,high
+"Bad smell in Room 402 of Main Block, it seems a dead rodent is stuck somewhere.",cleaning,high
+Water cooler near the 2nd floor corridor is dripping and making the floor slippery.,plumbing,medium
+No drinking water dispenser on the top floor of Science Block.,other,medium
+Someone spilled food in Lecture Hall 2 and it has not been cleaned since morning.,cleaning,medium
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. It mostly affects the evening classes.",lab,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. This is the second time this month.",it,high
+There is no shaded waiting area near the CS Department bus stop.,other,low
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. It mostly affects the evening classes.,plumbing,medium
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. Several classmates have noticed the same issue.",lab,medium
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It has been like this since Monday.,cleaning,medium
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. It has been like this since Monday.,it,medium
+Water is leaking from the ceiling of Room 402 in Admin Block whenever it rains.,plumbing,high
+"The parking area near Library is too small, bikes block the walkway.",other,medium
+ATM machine inside CS Department has been out of cash for a week.,other,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. This is the second time this month.",it,critical
+The corridor of Science Block is full of dust and litter.,cleaning,low
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It has been like this since Monday.,cleaning,medium
+The oscilloscope at bench 4 of Chemistry Lab gives wrong readings.,lab,medium
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. It has been like this since Monday.,plumbing,high
+No drinking water dispenser on the top floor of Engineering Block.,other,medium
+The whiteboard in Room 101 of Library is cracked and markers do not erase.,furniture,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It has been like this since Monday.",it,high
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. It has been like this since Monday.,furniture,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. Several classmates have noticed the same issue.,it,medium
+A pipe burst near Library and water is spreading to the corridor.,plumbing,critical
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It has been like this since Monday.",it,medium
+Water cooler near Lecture Hall 2 is dripping and making the floor slippery.,plumbing,medium
+The CCTV camera near CS Department entrance has been broken for since Monday.,security,high
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. This is the second time this month.",lab,critical
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. It mostly affects the evening classes.,electrical,critical
+My bicycle was stolen from the stand outside Hostel B.,security,high
+Water is leaking from the ceiling of Seminar Room 5 in Library whenever it rains.,plumbing,high
+The air conditioner in Digital Logic Lab failed and the servers are overheating.,lab,high
+A group of outsiders was harassing students near the Main Block gate.,security,critical
+Request for more seating in library. During exam weeks the library runs out of seats by 10 AM; additional seating or extended hours would help.,other,low
+The printer in Networking Lab is out of toner for a week.,lab,low
+The network printer in Hostel B is not reachable from any computer.,it,medium
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. Please fix it before the mid-term exams.",lab,medium
+The prayer room in Hostel B is too small for Friday gatherings.,other,low
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. It mostly affects the evening classes.,furniture,medium
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. It mostly affects the evening classes.,plumbing,high
+"CCTV camera not working at parking area. The CCTV camera covering the motorbike parking area has been off for a week, and two helmets were reported stolen. It has been like this since Monday.",security,high
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. This is the second time this month.,electrical,critical
+A pipe burst near Main Block and water is spreading to the corridor.,plumbing,critical
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor.",maintenance,medium
+"Chemical bottles in Digital Logic Lab are unlabeled, this is a safety hazard.",lab,critical
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Several classmates have noticed the same issue.",it,medium
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. This is the second time this month.,electrical,critical
+Ceiling tiles in Room 402 are loose and one already fell during a lecture.,maintenance,critical
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. This is the second time this month.,maintenance,medium
+Exposed wiring near the entrance of Hostel B. Students can touch it by accident.,electrical,critical
+"The washroom on the ground floor of Business School is flooded, water everywhere.",plumbing,high
+There is no shaded waiting area near the Admin Block bus stop.,other,low
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. It mostly affects the evening classes.,it,medium
+The ceiling fan in Room 402 is not working and the class gets very hot.,electrical,medium
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. This is the second time this month.,maintenance,low
+A pipe burst near Science Block and water is spreading to the corridor.,plumbing,critical
+My laptop was stolen from Seminar Room 5 in Main Block during the lunch break.,security,critical
+The air conditioner in Networking Lab failed and the servers are overheating.,lab,high
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. This is the second time this month.,furniture,low
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It mostly affects the evening classes.,cleaning,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Several classmates have noticed the same issue.",it,high
+The oscilloscope at bench 4 of Computer Lab 1 gives wrong readings.,lab,medium
+The main door of Room 402 in CS Department does not close properly.,maintenance,low
+The printer in Computer Lab 1 is out of toner for three days.,lab,low
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment.",lab,medium
+Windows of Lecture Hall 2 in CS Department have not been cleaned in over a month.,cleaning,low
+"None of the power outlets in Room 204 are working, we cannot charge laptops.",electrical,medium
+Exposed wiring near the entrance of CS Department. Students can touch it by accident.,electrical,critical
+The ceiling fan in Room 310 is not working and the class gets very hot.,electrical,medium
+"Door handle of Lecture Hall 2 came off completely, the room cannot be locked.",maintenance,medium
+A window glass in the 2nd floor corridor of Business School is cracked and may shatter.,maintenance,high
+"Not enough chairs in the 2nd floor corridor, thirty students share twenty seats.",furniture,medium
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes.,electrical,medium
+"Lost my student card somewhere near CS Department, need help recovering it.",other,low
+A tap in the Business School washroom has been running continuously for a week.,plumbing,medium
+Emergency exit door blocked. The emergency exit on the second floor of the Business School is blocked with stacked furniture. This is the second time this month.,security,high
+Blocked sink in Girls Hostel kitchen. The kitchen sink on the second floor is blocked and dirty water has been standing for two days. It has been like this since Monday.,plumbing,medium
+Loud construction noise next to Seminar Room 5 makes it impossible to focus in class.,other,medium
+"Dusty classroom after renovation. Room B-301 is covered in dust and paint debris after renovation work, but classes have already resumed there.",cleaning,low
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. Please fix it before the mid-term exams.,furniture,medium
+No water supply in the washrooms of Engineering Block since this morning.,plumbing,high
+Broken glass on the floor near Room 118 in Main Block needs urgent cleanup.,cleaning,high
+The air conditioner in Lecture Hall 2 of CS Department stopped cooling a week ago.,electrical,medium
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. It has been like this since Monday.,plumbing,high
+There is no shaded waiting area near the Main Block bus stop.,other,low
+Tube lights in Room 101 of Admin Block keep flickering during lectures.,electrical,low
+The printer in Chemistry Lab is out of toner for three days.,lab,low
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. It mostly affects the evening classes.,furniture,low
+Broken glass on the floor near Room 204 in Hostel B needs urgent cleanup.,cleaning,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It mostly affects the evening classes.",it,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap.,cleaning,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Several classmates have noticed the same issue.",it,medium
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. It has been like this since Monday.,electrical,high
+"Desks in Room 402 have sharp broken edges, a student tore a uniform.",furniture,high
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. It mostly affects the evening classes.,security,critical
+The prayer room in CS Department is too small for Friday gatherings.,other,low
+"The lock of Room 310 in Admin Block is broken, anyone can enter at night.",security,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes.",it,high
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. Several classmates have noticed the same issue.",electrical,low
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. Please fix it before the mid-term exams.,furniture,medium
+The corridor of Library is full of dust and litter.,cleaning,low
+"Desks in Room 310 have sharp broken edges, a student tore a uniform.",furniture,high
+Three keyboards and two mice are missing from Computer Lab 1.,lab,medium
+The university bus on the north route is always three days late.,other,medium
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. Please fix it before the mid-term exams.,it,high
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. It has been like this since Monday.,maintenance,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. Several classmates have noticed the same issue.,it,medium
+The air conditioner in Room 118 of Hostel B stopped cooling over a month ago.,electrical,medium
+"CCTV camera not working at parking area. The CCTV camera covering the motorbike parking area has been off for a week, and two helmets were reported stolen. This is the second time this month.",security,high
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. Please fix it before the mid-term exams.,security,high
+The printer in Electronics Lab 2 is out of toner for since Monday.,lab,low
+The elevator in Science Block has been out of order for two days.,maintenance,high
+The washroom in Business School has not been cleaned for since Monday and is unusable.,cleaning,high
+"The cafeteria food quality has dropped, several students got stomach aches.",other,high
+"Street lights outside Engineering Block are off, the path feels unsafe at night.",security,medium
+"Bad smell in Room 310 of Hostel B, it seems a dead rodent is stuck somewhere.",cleaning,high
+My laptop was stolen from Room 204 in Hostel B during the lunch break.,security,critical
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It mostly affects the evening classes.",it,high
+The notice board outside Room 402 fell off the wall.,maintenance,low
+"Half the computers in Electronics Lab 2 do not boot, we cannot complete our assignments.",lab,high
+"Emergency exit of Admin Block is locked with a chain, dangerous in case of fire.",security,critical
+"Street lights outside Business School are off, the path feels unsafe at night.",security,medium
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. Please fix it before the mid-term exams.",lab,critical
+The air conditioner in Room 101 of Engineering Block stopped cooling over a month ago.,electrical,medium
+Paint is peeling off the walls of Room 204 and falling on desks.,maintenance,low
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. It mostly affects the evening classes.,plumbing,low
+ATM machine inside Library has been out of cash for two days.,other,medium
+Windows of Lecture Hall 2 in Science Block have not been cleaned in three days.,cleaning,low
+The air conditioner in Room 118 of CS Department stopped cooling since Monday ago.,electrical,medium
+"Door handle of Room 402 came off completely, the room cannot be locked.",maintenance,medium
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. It mostly affects the evening classes.",lab,medium
+Windows of Room 101 in Engineering Block have not been cleaned in over a month.,cleaning,low
+The oscilloscope at bench 4 of Physics Lab gives wrong readings.,lab,medium
+"Not enough chairs in Lecture Hall 2, thirty students share twenty seats.",furniture,medium
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. This is the second time this month.,plumbing,high
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read. Please fix it before the mid-term exams.",furniture,low
+A pipe burst near Business School and water is spreading to the corridor.,plumbing,critical
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments.",lab,critical
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. It mostly affects the evening classes.,it,medium
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. This is the second time this month.,electrical,critical
+"The projector in Digital Logic Lab shows a blurred image, demonstrations are impossible.",lab,medium
+The corridor of Business School is full of dust and litter.,cleaning,low
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor. Please fix it before the mid-term exams.",maintenance,medium
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. Please fix it before the mid-term exams.,maintenance,high
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. This is the second time this month.",it,high
+My laptop was stolen from Room 204 in Admin Block during the lunch break.,security,critical
+Garbage bins outside Business School are overflowing and attracting flies.,cleaning,medium
+Blocked sink in Girls Hostel kitchen. The kitchen sink on the second floor is blocked and dirty water has been standing for two days. Several classmates have noticed the same issue.,plumbing,medium
+Water is leaking from the ceiling of Lecture Hall 2 in Admin Block whenever it rains.,plumbing,high
+Blocked sink in Girls Hostel kitchen. The kitchen sink on the second floor is blocked and dirty water has been standing for two days. Several classmates have noticed the same issue.,plumbing,medium
+The main gate guard was absent and unknown people entered Engineering Block.,security,high
+Photocopy shop near Admin Block overcharges students for printouts.,other,low
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It mostly affects the evening classes.,cleaning,medium
+The washroom in Main Block has not been cleaned for a week and is unusable.,cleaning,high
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. It has been like this since Monday.,furniture,low
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. Several classmates have noticed the same issue.,cleaning,high
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. This is the second time this month.,furniture,medium
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. Please fix it before the mid-term exams.,electrical,critical
+My laptop was stolen from Room 402 in Admin Block during the lunch break.,security,critical
+"Door handle of Room 101 came off completely, the room cannot be locked.",maintenance,medium
+The corridor of Hostel B is full of dust and litter.,cleaning,low
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read.",furniture,low
+Broken glass on the floor near Room 101 in Hostel B needs urgent cleanup.,cleaning,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. Several classmates have noticed the same issue.,it,low
+"Notice board information outdated. The notice board outside the Student Center still shows last semester's exam schedule, which is confusing new students. This is the second time this month.",other,low
+"Lost my student card somewhere near Science Block, need help recovering it.",other,low
+The staircase railing in Engineering Block is loose and unsafe.,maintenance,high
+The main gate guard was absent and unknown people entered Admin Block.,security,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. It has been like this since Monday.",it,high
+Power supply units at several benches in Physics Lab are burnt out.,lab,high
+Benches in Room 402 of Business School are termite-infested and crumbling.,furniture,medium
+"Chemical bottles in Physics Lab are unlabeled, this is a safety hazard.",lab,critical
+Loud construction noise next to Room 101 makes it impossible to focus in class.,other,medium
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. Several classmates have noticed the same issue.",lab,critical
+The printer in Digital Logic Lab is out of toner for three days.,lab,low
+A light fixture is hanging loose from the ceiling in Room 310 and may fall.,electrical,high
+The CCTV camera near Main Block entrance has been broken for three days.,security,high
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing.,plumbing,medium
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures.,furniture,medium
+The whiteboard in the 2nd floor corridor of Hostel B is cracked and markers do not erase.,furniture,low
+The drain in the Science Block washroom is blocked and smells terrible.,plumbing,medium
+"The projector in Chemistry Lab shows a blurred image, demonstrations are impossible.",lab,medium
+A light fixture is hanging loose from the ceiling in Room 101 and may fall.,electrical,high
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures.,furniture,medium
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. It has been like this since Monday.",electrical,low
+Blocked sink in Girls Hostel kitchen. The kitchen sink on the second floor is blocked and dirty water has been standing for two days.,plumbing,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Several classmates have noticed the same issue.",it,high
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It mostly affects the evening classes.",it,high
+"Emergency exit of Hostel B is locked with a chain, dangerous in case of fire.",security,critical
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. It has been like this since Monday.",electrical,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides.",it,high
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. It mostly affects the evening classes.,maintenance,medium
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. It has been like this since Monday.",lab,critical
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting.,maintenance,medium
+Required software is not installed on the machines in Electronics Lab 2.,lab,medium
+Suspicious person loitering near the Science Block parking area in the evening.,security,high
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. It has been like this since Monday.,security,critical
+A tap in the Engineering Block washroom has been running continuously for over a month.,plumbing,medium
+Exposed wiring near the entrance of Admin Block. Students can touch it by accident.,electrical,critical
+The prayer room in Business School is too small for Friday gatherings.,other,low
+A group of outsiders was harassing students near the CS Department gate.,security,critical
+"Frequent power tripping in CS Department, the breaker shuts off every hour.",electrical,high
+The elevator in Library has been out of order for three days.,maintenance,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally.,it,medium
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes. It has been like this since Monday.,electrical,medium
+Tube lights in Seminar Room 5 of Business School keep flickering during lectures.,electrical,low
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post.,security,high
+The elevator in Library has been out of order for since Monday.,maintenance,high
+"Chemical bottles in Chemistry Lab are unlabeled, this is a safety hazard.",lab,critical
+"Emergency exit of Engineering Block is locked with a chain, dangerous in case of fire.",security,critical
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Please fix it before the mid-term exams.",it,high
+Power supply units at several benches in Digital Logic Lab are burnt out.,lab,high
+Paint is peeling off the walls of Room 118 and falling on desks.,maintenance,low
+Request for more seating in library. During exam weeks the library runs out of seats by 10 AM; additional seating or extended hours would help. Several classmates have noticed the same issue.,other,low
+The main door of Lecture Hall 2 in CS Department does not close properly.,maintenance,low
+"The washroom on the ground floor of Main Block is flooded, water everywhere.",plumbing,high
+Flush is broken in the second floor washroom of Science Block.,plumbing,low
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. It mostly affects the evening classes.,security,critical
+The main gate guard was absent and unknown people entered Business School.,security,high
+"The library closes too early during exam season, please extend timings.",other,medium
+The prayer room in Engineering Block is too small for Friday gatherings.,other,low
+A window glass in Lecture Hall 2 of Library is cracked and may shatter.,maintenance,high
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read. It has been like this since Monday.",furniture,low
+The notice board outside Room 204 fell off the wall.,maintenance,low
+The elevator in Science Block has been out of order for a week.,maintenance,high
+The university bus on the north route is always a week late.,other,medium
+"Bad smell in the 2nd floor corridor of Hostel B, it seems a dead rodent is stuck somewhere.",cleaning,high
+"None of the power outlets in Room 310 are working, we cannot charge laptops.",electrical,medium
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read.",furniture,low
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. This is the second time this month.,security,critical
+"Notice board information outdated. The notice board outside the Student Center still shows last semester's exam schedule, which is confusing new students. It mostly affects the evening classes.",other,low
+"Dusty classroom after renovation. Room B-301 is covered in dust and paint debris after renovation work, but classes have already resumed there. Please fix it before the mid-term exams.",cleaning,low
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery.,plumbing,high
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. This is the second time this month.,cleaning,medium
+Blocked sink in Girls Hostel kitchen. The kitchen sink on the second floor is blocked and dirty water has been standing for two days.,plumbing,medium
+Benches in the 2nd floor corridor of Business School are termite-infested and crumbling.,furniture,medium
+The CCTV camera near Engineering Block entrance has been broken for two days.,security,high
+Blocked sink in Girls Hostel kitchen. The kitchen sink on the second floor is blocked and dirty water has been standing for two days. This is the second time this month.,plumbing,medium
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. This is the second time this month.,cleaning,medium
+Garbage bins outside Engineering Block are overflowing and attracting flies.,cleaning,medium
+Stray dogs near main gate. A group of stray dogs gathers near the main gate in the evening and has chased several students. Several classmates have noticed the same issue.,other,medium
+The elevator in CS Department has been out of order for over a month.,maintenance,high
+My laptop was stolen from Room 310 in Main Block during the lunch break.,security,critical
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. It mostly affects the evening classes.",lab,critical
+There is no shaded waiting area near the Engineering Block bus stop.,other,low
+"Bad smell in the 2nd floor corridor of Science Block, it seems a dead rodent is stuck somewhere.",cleaning,high
+"Emergency exit of Science Block is locked with a chain, dangerous in case of fire.",security,critical
+The drain in the Hostel B washroom is blocked and smells terrible.,plumbing,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Please fix it before the mid-term exams.",it,high
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. It has been like this since Monday.,maintenance,high
+Benches in Lecture Hall 2 of Science Block are termite-infested and crumbling.,furniture,medium
+The printer in Chemistry Lab is out of toner for since Monday.,lab,low
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. It has been like this since Monday.,maintenance,medium
+Tube lights in Room 101 of Library keep flickering during lectures.,electrical,low
+A pipe burst near Admin Block and water is spreading to the corridor.,plumbing,critical
+The air conditioner in Chemistry Lab failed and the servers are overheating.,lab,high
+The air conditioner in Room 204 of Library stopped cooling a week ago.,electrical,medium
+Windows of Room 118 in Science Block have not been cleaned in three days.,cleaning,low
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap.,cleaning,medium
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. This is the second time this month.,furniture,high
+The smart board in Room 204 of CS Department does not connect to laptops.,it,medium
+"Several chairs in Room 101 of Hostel B are broken, students sit on the floor.",furniture,medium
+The bench in Room 118 is wobbly and about to collapse.,furniture,medium
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. This is the second time this month.,maintenance,medium
+Power supply units at several benches in Computer Lab 1 are burnt out.,lab,high
+My laptop was stolen from Room 101 in Business School during the lunch break.,security,critical
+My laptop was stolen from Room 402 in Library during the lunch break.,security,critical
+The smart board in the 2nd floor corridor of Main Block does not connect to laptops.,it,medium
+Stray dogs roam near the Library entrance and scare students.,other,high
+Garbage piling up near cafeteria. Garbage bags have been left beside the cafeteria entrance for two days and are attracting stray animals. Several classmates have noticed the same issue.,cleaning,medium
+My laptop was stolen from Room 118 in Business School during the lunch break.,security,critical
+The notice board outside Lecture Hall 2 fell off the wall.,maintenance,low
+The whiteboard in Room 402 of Business School is cracked and markers do not erase.,furniture,low
+"The washroom on the ground floor of Hostel B is flooded, water everywhere.",plumbing,high
+"Several chairs in Room 118 of Admin Block are broken, students sit on the floor.",furniture,medium
+The prayer room in Main Block is too small for Friday gatherings.,other,low
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. This is the second time this month.,plumbing,medium
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. This is the second time this month.,security,critical
+"Desks in the 2nd floor corridor have sharp broken edges, a student tore a uniform.",furniture,high
+The CCTV camera near Admin Block entrance has been broken for over a month.,security,high
+The cupboard in Room 101 is wobbly and about to collapse.,furniture,medium
+A tap in the Engineering Block washroom has been running continuously for since Monday.,plumbing,medium
+A tap in the Science Block washroom has been running continuously for two days.,plumbing,medium
+Stray dogs roam near the Engineering Block entrance and scare students.,other,high
+ATM machine inside Business School has been out of cash for since Monday.,other,medium
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. It has been like this since Monday.,security,critical
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. It has been like this since Monday.,maintenance,medium
+Exposed wiring near the entrance of Science Block. Students can touch it by accident.,electrical,critical
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides.",it,high
+"The parking area near Business School is too small, bikes block the walkway.",other,medium
+The air conditioner in Lecture Hall 2 of Engineering Block stopped cooling three days ago.,electrical,medium
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing.,furniture,medium
+A light fixture is hanging loose from the ceiling in Room 204 and may fall.,electrical,high
+"Desks in Room 204 have sharp broken edges, a student tore a uniform.",furniture,high
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. Please fix it before the mid-term exams.,plumbing,medium
+Loud construction noise next to the 2nd floor corridor makes it impossible to focus in class.,other,medium
+"Several chairs in Lecture Hall 2 of CS Department are broken, students sit on the floor.",furniture,medium
+"Bad smell in the 2nd floor corridor of CS Department, it seems a dead rodent is stuck somewhere.",cleaning,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Several classmates have noticed the same issue.",it,high
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. It has been like this since Monday.,electrical,critical
+The staircase railing in CS Department is loose and unsafe.,maintenance,high
+The CCTV camera near Science Block entrance has been broken for a week.,security,high
+Three keyboards and two mice are missing from Physics Lab.,lab,medium
+Water is leaking from the ceiling of Lecture Hall 2 in Library whenever it rains.,plumbing,high
+The CCTV camera near Admin Block entrance has been broken for since Monday.,security,high
+"WiFi in Main Block has been down for over a month, we cannot access the LMS.",it,high
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Please fix it before the mid-term exams.",it,high
+Someone spilled food in the 2nd floor corridor and it has not been cleaned since morning.,cleaning,medium
+Benches in Room 118 of Business School are termite-infested and crumbling.,furniture,medium
+Sparking switchboard near lab entrance. The switchboard beside the entrance of Electronics Lab 2 produces sparks when the light switch is used. There is a burning smell around it. Several classmates have noticed the same issue.,electrical,critical
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally.,it,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It mostly affects the evening classes.",it,high
+A window glass in Seminar Room 5 of Engineering Block is cracked and may shatter.,maintenance,high
+"Lost my student card somewhere near Hostel B, need help recovering it.",other,low
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. Several classmates have noticed the same issue.,maintenance,medium
+"Damaged whiteboard in Room A-210. The whiteboard surface is cracked and markers no longer erase properly, making the board difficult to read.",furniture,low
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. This is the second time this month.",electrical,low
+Garbage piling up near cafeteria. Garbage bags have been left beside the cafeteria entrance for two days and are attracting stray animals. Several classmates have noticed the same issue.,cleaning,medium
+There is no shaded waiting area near the Hostel B bus stop.,other,low
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. It has been like this since Monday.,furniture,medium
+ATM machine inside Engineering Block has been out of cash for three days.,other,medium
+No water supply in the washrooms of Science Block since this morning.,plumbing,high
+ATM machine inside Business School has been out of cash for over a month.,other,medium
+A window glass in Lecture Hall 2 of Hostel B is cracked and may shatter.,maintenance,high
+A group of outsiders was harassing students near the Hostel B gate.,security,critical
+Sparks coming from the switchboard in the 2nd floor corridor of Admin Block. It smells like burning plastic.,electrical,critical
+The printer in Networking Lab is out of toner for over a month.,lab,low
+Flush is broken in the second floor washroom of Main Block.,plumbing,low
+"None of the power outlets in Room 402 are working, we cannot charge laptops.",electrical,medium
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. Please fix it before the mid-term exams.,maintenance,critical
+Windows of Lecture Hall 2 in CS Department have not been cleaned in three days.,cleaning,low
+Paint is peeling off the walls of Room 402 and falling on desks.,maintenance,low
+"Lost my student card somewhere near Library, need help recovering it.",other,low
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor. It has been like this since Monday.",maintenance,medium
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Several classmates have noticed the same issue.",it,medium
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting. It mostly affects the evening classes.,maintenance,low
+The door of the cupboard in Room 310 fell off its hinges.,furniture,low
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Several classmates have noticed the same issue.",it,high
+The printer in Networking Lab is out of toner for two days.,lab,low
+Water is leaking from the ceiling of Room 310 in Admin Block whenever it rains.,plumbing,high
+The notice board outside Room 310 fell off the wall.,maintenance,low
+The desk in Room 101 is wobbly and about to collapse.,furniture,medium
+Power supply units at several benches in Networking Lab are burnt out.,lab,high
+Someone spilled food in Room 118 and it has not been cleaned since morning.,cleaning,medium
+Exposed wiring near the entrance of Library. Students can touch it by accident.,electrical,critical
+Stray dogs roam near the CS Department entrance and scare students.,other,high
+"The parking area near Engineering Block is too small, bikes block the walkway.",other,medium
+Stray dogs roam near the Business School entrance and scare students.,other,high
+The smart board in Room 402 of Hostel B does not connect to laptops.,it,medium
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes. Several classmates have noticed the same issue.,electrical,medium
+Three keyboards and two mice are missing from Networking Lab.,lab,medium
+Stray dogs roam near the Science Block entrance and scare students.,other,high
+Tube lights in Room 402 of Engineering Block keep flickering during lectures.,electrical,low
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. Several classmates have noticed the same issue.,furniture,low
+The elevator in Hostel B has been out of order for a week.,maintenance,high
+The university bus on the north route is always since Monday late.,other,medium
+The whiteboard in Seminar Room 5 of Business School is cracked and markers do not erase.,furniture,low
+The notice board outside Seminar Room 5 fell off the wall.,maintenance,low
+Sparks coming from the switchboard in Room 118 of Hostel B. It smells like burning plastic.,electrical,critical
+"The lock of Room 310 in CS Department is broken, anyone can enter at night.",security,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes.",it,high
+Broken glass on the floor near Room 402 in Business School needs urgent cleanup.,cleaning,high
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. Several classmates have noticed the same issue.,cleaning,medium
+Ceiling tiles in Room 204 are loose and one already fell during a lecture.,maintenance,critical
+"Dusty classroom after renovation. Room B-301 is covered in dust and paint debris after renovation work, but classes have already resumed there. It mostly affects the evening classes.",cleaning,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Several classmates have noticed the same issue.",it,high
+Sparks coming from the switchboard in Lecture Hall 2 of CS Department. It smells like burning plastic.,electrical,critical
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes. This is the second time this month.,electrical,medium
+The main door of Room 402 in Engineering Block does not close properly.,maintenance,low
+The printer in Physics Lab is out of toner for three days.,lab,low
+Three keyboards and two mice are missing from Chemistry Lab.,lab,medium
+Tube lights in Room 204 of Main Block keep flickering during lectures.,electrical,low
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor. It mostly affects the evening classes.",maintenance,medium
+Required software is not installed on the machines in Digital Logic Lab.,lab,medium
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes. It has been like this since Monday.,electrical,low
+The main gate guard was absent and unknown people entered Main Block.,security,high
+"The lock of the 2nd floor corridor in Hostel B is broken, anyone can enter at night.",security,high
+"The lock of Lecture Hall 2 in CS Department is broken, anyone can enter at night.",security,high
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. Several classmates have noticed the same issue.",electrical,low
+"The lock of Room 101 in Hostel B is broken, anyone can enter at night.",security,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Please fix it before the mid-term exams.",it,high
+"The parking area near CS Department is too small, bikes block the walkway.",other,medium
+Benches in Room 101 of Engineering Block are termite-infested and crumbling.,furniture,medium
+The whiteboard in Room 310 of Hostel B is cracked and markers do not erase.,furniture,low
+A group of outsiders was harassing students near the Business School gate.,security,critical
+A pipe burst near Hostel B and water is spreading to the corridor.,plumbing,critical
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. This is the second time this month.,maintenance,high
+The whiteboard in Room 118 is wobbly and about to collapse.,furniture,medium
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. Several classmates have noticed the same issue.,security,critical
+Flush is broken in the second floor washroom of Admin Block.,plumbing,low
+Loud construction noise next to Room 310 makes it impossible to focus in class.,other,medium
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It has been like this since Monday.,cleaning,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides.",it,high
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. It mostly affects the evening classes.,maintenance,high
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. It has been like this since Monday.,furniture,low
+The whiteboard in the Admin Block staff room drawer lock is jammed.,furniture,low
+No drinking water dispenser on the top floor of CS Department.,other,medium
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. It has been like this since Monday.,it,low
+The oscilloscope at bench 4 of Networking Lab gives wrong readings.,lab,medium
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. It has been like this since Monday.,furniture,medium
+Garbage bins outside Main Block are overflowing and attracting flies.,cleaning,medium
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor. It has been like this since Monday.",maintenance,medium
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Several classmates have noticed the same issue.",it,high
+"Several chairs in the 2nd floor corridor of CS Department are broken, students sit on the floor.",furniture,medium
+The main gate guard was absent and unknown people entered CS Department.,security,high
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. Please fix it before the mid-term exams.,plumbing,high
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. This is the second time this month.,plumbing,medium
+Photocopy shop near Main Block overcharges students for printouts.,other,low
+Water cooler near Room 118 is dripping and making the floor slippery.,plumbing,medium
+A tap in the Engineering Block washroom has been running continuously for three days.,plumbing,medium
+The prayer room in Science Block is too small for Friday gatherings.,other,low
+"Door handle of the 2nd floor corridor came off completely, the room cannot be locked.",maintenance,medium
+"Emergency exit of Business School is locked with a chain, dangerous in case of fire.",security,critical
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. Please fix it before the mid-term exams.,plumbing,medium
+Wobbly desks in Computer Lab 1. Several desks in Computer Lab 1 are unstable and monitors shake while typing. It mostly affects the evening classes.,furniture,low
+Loud construction noise next to Room 402 makes it impossible to focus in class.,other,medium
+Photocopy shop near Engineering Block overcharges students for printouts.,other,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It mostly affects the evening classes.",it,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. This is the second time this month.",it,high
+Power supply units at several benches in Chemistry Lab are burnt out.,lab,high
+"Power outlets dead in Study Hall. None of the wall sockets on the left side of the study hall supply power, so students cannot charge laptops. This is the second time this month.",electrical,low
+"Half the computers in Physics Lab do not boot, we cannot complete our assignments.",lab,high
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. This is the second time this month.",lab,critical
+The cupboard in the CS Department staff room drawer lock is jammed.,furniture,low
+Broken glass on the floor near Room 204 in Admin Block needs urgent cleanup.,cleaning,high
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. This is the second time this month.",lab,high
+The smart board in Lecture Hall 2 of Engineering Block does not connect to laptops.,it,medium
+"Fume hood exhaust not working in Chemistry Lab. The exhaust fan of fume hood 3 is not running, so chemical fumes stay inside the lab during experiments. It mostly affects the evening classes.",lab,critical
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes. Please fix it before the mid-term exams.",it,critical
+Photocopy shop near Science Block overcharges students for printouts.,other,low
+Garbage piling up near cafeteria. Garbage bags have been left beside the cafeteria entrance for two days and are attracting stray animals. This is the second time this month.,cleaning,medium
+The washroom in Library has not been cleaned for two days and is unusable.,cleaning,high
+"Lost my student card somewhere near Admin Block, need help recovering it.",other,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It mostly affects the evening classes.",it,high
+The air conditioner in the 2nd floor corridor of Science Block stopped cooling a week ago.,electrical,medium
+"The washroom on the ground floor of Engineering Block is flooded, water everywhere.",plumbing,high
+Tube lights not working in Classroom A-108. Four of the six tube lights in A-108 have stopped working and the room is too dark for evening classes.,electrical,medium
+Water cooler near Room 402 is dripping and making the floor slippery.,plumbing,medium
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures.,furniture,medium
+Unidentified person in hostel corridor. An unidentified person without a student card was seen in the hostel corridor late at night. The entrance guard was not at the post. This is the second time this month.,security,critical
+Required software is not installed on the machines in Computer Lab 1.,lab,medium
+"Broken door lock in Classroom B-112. The door lock of B-112 is jammed and the door cannot be closed during lectures, causing noise from the corridor. Several classmates have noticed the same issue.",maintenance,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It mostly affects the evening classes.",it,critical
+"Lost my student card somewhere near Business School, need help recovering it.",other,low
+"Desks in Room 118 have sharp broken edges, a student tore a uniform.",furniture,high
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. This is the second time this month.,plumbing,high
+My bicycle was stolen from the stand outside CS Department.,security,high
+"Internet in Room 402 is extremely slow, pages take minutes to load.",it,medium
+Someone spilled food in Room 310 and it has not been cleaned since morning.,cleaning,medium
+"Emergency exit of CS Department is locked with a chain, dangerous in case of fire.",security,critical
+The door of the cupboard in Room 204 fell off its hinges.,furniture,low
+The CCTV camera near CS Department entrance has been broken for two days.,security,high
+Lab PCs unable to access LMS portal. Around 15 computers in Computer Lab 3 cannot open the LMS portal; the browser shows a DNS error while other websites load normally. Please fix it before the mid-term exams.,it,medium
+The printer in Chemistry Lab is out of toner for over a month.,lab,low
+"Half the computers in Computer Lab 1 do not boot, we cannot complete our assignments.",lab,high
+My laptop was stolen from Seminar Room 5 in Admin Block during the lunch break.,security,critical
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. It mostly affects the evening classes.",it,high
+"Wi-Fi disconnects every few minutes in Library. The CampusNet Wi-Fi on the second floor of the library drops every 5–10 minutes, making it impossible to download course material or submit online quizzes.",it,high
+Water leakage from washroom ceiling. Water is dripping continuously from the ceiling of the ground-floor washroom and the floor stays wet and slippery. It mostly affects the evening classes.,plumbing,high
+Sparks coming from the switchboard in Room 310 of Engineering Block. It smells like burning plastic.,electrical,critical
+Windows of Room 310 in Main Block have not been cleaned in three days.,cleaning,low
+"CCTV camera not working at parking area. The CCTV camera covering the motorbike parking area has been off for a week, and two helmets were reported stolen. Please fix it before the mid-term exams.",security,high
+The air conditioner in the 2nd floor corridor of Library stopped cooling since Monday ago.,electrical,medium
+"Microscopes missing objective lenses. Three microscopes in the Biology Lab are missing their 40x objective lenses, so students have to share equipment. It mostly affects the evening classes.",lab,medium
+Tube lights in the 2nd floor corridor of Engineering Block keep flickering during lectures.,electrical,low
+Ceiling tiles falling in corridor. Two ceiling tiles near the first-floor stairs have fallen and others look loose. This is a risk for students walking below. Please fix it before the mid-term exams.,maintenance,high
+The printer in Digital Logic Lab is out of toner for a week.,lab,low
+Garbage bins outside Science Block are overflowing and attracting flies.,cleaning,medium
+Water cooler not dispensing cold water. The water cooler near the cafeteria only dispenses warm water and the drip tray is overflowing. Several classmates have noticed the same issue.,plumbing,medium
+Broken chairs in Lecture Hall 2. At least eight chairs in Lecture Hall 2 have broken armrests or loose legs. Students are standing during long lectures. Several classmates have noticed the same issue.,furniture,low
+The drain in the Engineering Block washroom is blocked and smells terrible.,plumbing,medium
+Windows of the 2nd floor corridor in Business School have not been cleaned in three days.,cleaning,low
+"Frequent power tripping in Library, the breaker shuts off every hour.",electrical,high
+Air conditioner leaking and not cooling. The split air conditioner in the seminar room leaks water onto the floor and blows warm air even at the lowest setting.,maintenance,medium
+The washroom in Hostel B has not been cleaned for two days and is unusable.,cleaning,high
+Washrooms not cleaned in Engineering Block. The first-floor washrooms have not been cleaned since yesterday morning; bins are overflowing and there is no soap. It has been like this since Monday.,cleaning,low
+The whiteboard in Lecture Hall 2 of Engineering Block is cracked and markers do not erase.,furniture,low
+"Projector not displaying in Room B-204. The ceiling projector turns on but shows ""No Signal"" for both HDMI and VGA inputs. Two lectures this week were delivered without slides. Several classmates have noticed the same issue.",it,medium
+No drinking water dispenser on the top floor of Admin Block.,other,medium
+Emergency exit door blocked. The emergency exit on the second floor of the Business School is blocked with stacked furniture.,security,high
+There is no shaded waiting area near the Science Block bus stop.,other,low
