@@ -48,7 +48,7 @@
   function redirectIfSignedIn() {
     const session = Api.auth.current();
     if (session && session.role === 'admin') {
-      window.location.replace('/student/dashboard');
+      window.location.replace('/admin/dashboard');
       return true;
     }
     return false;

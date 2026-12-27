@@ -46,7 +46,7 @@
           <p class="hero-lead">SmartCampus gives students one place to report Wi-Fi outages, broken furniture, faulty lab equipment and safety concerns — and gives administrators AI-recommended categories, priorities and departments to resolve them faster.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="/student/login"><i class="fa-solid fa-circle-plus"></i>Report a problem</a>
-            <a class="btn btn-light btn-lg" href="admin//admin/login">Open admin console<i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn btn-light btn-lg" href="/admin/login">Open admin console<i class="fa-solid fa-arrow-right"></i></a>
           </div>
           <div class="hero-stats">
             <div><strong>9</strong><span>Problem categories</span></div>
@@ -204,7 +204,7 @@
                 <li><i class="fa-solid fa-circle-check"></i>Analyse trends and export reports</li>
               </ul>
               <div class="portal-actions">
-                <a class="btn btn-navy" href="admin//admin/login">Sign in to the console</a>
+                <a class="btn btn-navy" href="/admin/login">Sign in to the console</a>
               </div>
             </div>
           </article>

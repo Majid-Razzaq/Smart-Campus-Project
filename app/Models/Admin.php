@@ -9,9 +9,26 @@ class Admin extends Authenticatable
 {
     use Notifiable;
 
-    protected $fillable = ['name', 'email', 'phone', 'role', 'password'];
+    protected $table = 'admins';
 
-    protected $hidden = ['password', 'remember_token'];
+    protected $primaryKey = 'email';
+
+    public $incrementing = false;
+
+    protected $keyType = 'string';
+
+    protected $fillable = [
+        'name',
+        'email',
+        'phone',
+        'role',
+        'password',
+    ];
+
+    protected $hidden = [
+        'password',
+        'remember_token',
+    ];
 
     protected function casts(): array
     {

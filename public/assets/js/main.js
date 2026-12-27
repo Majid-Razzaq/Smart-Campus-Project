@@ -346,7 +346,13 @@
         await Api.auth.login({ role, identifier: data.identifier, password: data.password, remember: !!data.remember });
         if (data.remember) Api.store.set(rememberKey, data.identifier.trim()); else Api.store.remove(rememberKey);
         Validation.alert(form, 'success', 'Signed in successfully. Redirecting…');
-        setTimeout(() => { window.location.href = '/student/dashboard'; }, 450);
+        setTimeout(() => {
+          const dashboard = role === 'admin'
+            ? '/admin/dashboard'
+            : '/student/dashboard';
+
+          window.location.href = dashboard;
+        }, 450);
       } catch (err) {
         Validation.alert(form, 'error', err.message);
         setLoading(button, false);
@@ -416,17 +422,21 @@
       notifLink: ['/student/complaint-tracking', 'Open complaint tracker'],
       help: `<div class="sidebar-help"><h3><i class="fa-solid fa-shield-halved"></i> Urgent safety issue?</h3><p>For fire, injury or immediate danger, call Campus Security first.</p><a href="tel:+922134567107"><i class="fa-solid fa-phone"></i> 021-3456-7107</a></div>`,
       sections: [
-        { label: 'Overview', items: [
-          { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: '/student/dashboard' },
-          { id: 'report-problem', label: 'Report a Problem', icon: 'fa-circle-plus', href: '/student/report-problem' },
-          { id: 'ai-analysis', label: 'AI Analysis', icon: 'fa-wand-magic-sparkles', href: '/student/ai-analysis' },
-          { id: 'complaint-tracking', label: 'Track Complaints', icon: 'fa-route', href: '/student/complaint-tracking' },
-          { id: 'feedback-history', label: 'Feedback & History', icon: 'fa-clock-rotate-left', href: '/student/feedback-history' }
-        ] },
-        { label: 'Account', items: [
-          { id: 'profile', label: 'Profile', icon: 'fa-user', href: '/student/profile' },
-          { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: '/admin/login', action: 'logout' }
-        ] }
+        {
+          label: 'Overview', items: [
+            { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: '/student/dashboard' },
+            { id: 'report-problem', label: 'Report a Problem', icon: 'fa-circle-plus', href: '/student/report-problem' },
+            { id: 'ai-analysis', label: 'AI Analysis', icon: 'fa-wand-magic-sparkles', href: '/student/ai-analysis' },
+            { id: 'complaint-tracking', label: 'Track Complaints', icon: 'fa-route', href: '/student/complaint-tracking' },
+            { id: 'feedback-history', label: 'Feedback & History', icon: 'fa-clock-rotate-left', href: '/student/feedback-history' }
+          ]
+        },
+        {
+          label: 'Account', items: [
+            { id: 'profile', label: 'Profile', icon: 'fa-user', href: '/student/profile' },
+            { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: '/admin/login', action: 'logout' }
+          ]
+        }
       ]
     },
     admin: {
@@ -439,20 +449,26 @@
       notifLink: ['/admin/complaints', 'Go to complaint management'],
       help: `<div class="sidebar-help"><h3><i class="fa-solid fa-flask"></i> Sample AI mode</h3><p>AI results are frontend samples until the Flask service is connected.</p><a href="ai-management.html#chroma">View AI setup <i class="fa-solid fa-arrow-right"></i></a></div>`,
       sections: [
-        { label: 'Operations', items: [
-          { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: '/student/dashboard' },
-          { id: 'students', label: 'Students', icon: 'fa-user-graduate', href: '/admin/students' },
-          { id: 'complaints', label: 'Complaints', icon: 'fa-clipboard-list', href: '/admin/complaints' },
-          { id: 'departments', label: 'Departments', icon: 'fa-building', href: '/admin/departments' }
-        ] },
-        { label: 'Intelligence', items: [
-          { id: 'ai-management', label: 'AI Management', icon: 'fa-brain', href: 'ai-management.html' },
-          { id: 'analytics', label: 'Reports & Analytics', icon: 'fa-chart-pie', href: '/admin/analytics' }
-        ] },
-        { label: 'Account', items: [
-          { id: 'profile', label: 'Profile', icon: 'fa-user-shield', href: '/student/profile' },
-          { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: '/admin/login', action: 'logout' }
-        ] }
+        {
+          label: 'Operations', items: [
+            { id: 'dashboard', label: 'Dashboard', icon: 'fa-gauge-high', href: '/student/dashboard' },
+            { id: 'students', label: 'Students', icon: 'fa-user-graduate', href: '/admin/students' },
+            { id: 'complaints', label: 'Complaints', icon: 'fa-clipboard-list', href: '/admin/complaints' },
+            { id: 'departments', label: 'Departments', icon: 'fa-building', href: '/admin/departments' }
+          ]
+        },
+        {
+          label: 'Intelligence', items: [
+            { id: 'ai-management', label: 'AI Management', icon: 'fa-brain', href: 'ai-management.html' },
+            { id: 'analytics', label: 'Reports & Analytics', icon: 'fa-chart-pie', href: '/admin/analytics' }
+          ]
+        },
+        {
+          label: 'Account', items: [
+            { id: 'profile', label: 'Profile', icon: 'fa-user-shield', href: '/student/profile' },
+            { id: 'logout', label: 'Logout', icon: 'fa-arrow-right-from-bracket', href: '/admin/login', action: 'logout' }
+          ]
+        }
       ]
     }
   };
