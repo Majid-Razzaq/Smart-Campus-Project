@@ -2,7 +2,7 @@
 
 return [
 
-    'default' => env('DB_CONNECTION', 'oracle'),
+'default' => env('DB_CONNECTION', 'mysql'),
 
     'connections' => [
 
@@ -27,6 +27,23 @@ return [
             'load_balance' => env('DB_LOAD_BALANCE', 'yes'),
             'max_name_len' => env('ORA_MAX_NAME_LEN', 128),
             'dynamic' => [],
+        ],
+
+        'mysql' => [
+            'driver' => 'mysql',
+            'url' => env('DATABASE_URL'),
+            'host' => env('DB_HOST', '127.0.0.1'),
+            'port' => env('DB_PORT', '3306'),
+            'database' => env('DB_DATABASE', 'main'),
+            'username' => env('DB_USERNAME', 'root'),
+            'password' => env('DB_PASSWORD', ''),
+            'unix_socket' => env('DB_SOCKET', ''),
+            'charset' => 'utf8mb4',
+            'collation' => 'utf8mb4_unicode_ci',
+            'prefix' => '',
+            'prefix_indexes' => true,
+            'strict' => true,
+            'engine' => null,
         ],
 
         /*
