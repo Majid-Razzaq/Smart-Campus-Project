@@ -1,3 +1,4 @@
+update
 # SmartCampus — AI-Based Smart Campus Problem Reporting & Resolution System
 
 Frontend for a university semester project. Students report campus facility problems (Wi-Fi, electrical, furniture, labs, plumbing, cleaning, security…) and administrators review AI recommendations, assign departments and track every complaint to resolution.
