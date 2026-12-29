@@ -35,8 +35,8 @@
         </div>
 
         <!-- INTEGRATION: Laravel route POST /login -->
-        <form id="loginForm" novalidate>
-          <div class="form-alert" data-form-alert hidden></div>
+<form id="loginForm" method="POST" action="{{ url('/student/login') }}" novalidate>
+    @csrf          <div class="form-alert" data-form-alert hidden></div>
 
           <div class="form-field">
             <label class="form-label" for="identifier">University email or student ID</label>

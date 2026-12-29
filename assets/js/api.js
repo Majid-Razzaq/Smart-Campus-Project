@@ -253,23 +253,52 @@
     auth: {
       current: () => Session.get(),
 
-      login({ role, identifier, password, remember }) {
-        // INTEGRATION: POST /login (Laravel) → session cookie + user payload
-        const id = String(identifier || '').trim().toLowerCase();
-        if (role === 'admin') {
-          const admin = Store.get('admin');
-          if (!admin || admin.email.toLowerCase() !== id || admin.password !== password) return reject('Incorrect email or password.');
-          const session = { role: 'admin', userId: admin.id, name: admin.name, email: admin.email };
-          Session.set(session, remember);
-          return respond(session, 500);
-        }
-        const student = all('students').find(s => s.email.toLowerCase() === id || s.id.toLowerCase() === id);
-        if (!student || student.password !== password) return reject('Incorrect student ID/email or password.');
-        if (student.status !== 'active') return reject('This account is deactivated. Please contact the Student Affairs office.');
-        const session = { role: 'student', userId: student.id, name: student.name, email: student.email };
-        Session.set(session, remember);
-        return respond(session, 500);
-      },
+      
+async login({ role, identifier, password, remember }) {
+  const endpoint = role === 'admin'
+    ? '/admin/login'
+    : '/student/login';
+
+  const csrfToken = document.querySelector('meta[name="csrf-token"]')?.content;
+
+  if (!csrfToken) {
+    throw new Error('CSRF token not found. Please refresh the login page.');
+  }
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    credentials: 'same-origin',
+    headers: {
+      'Content-Type': 'application/json',
+      'Accept': 'application/json',
+      'X-CSRF-TOKEN': csrfToken
+    },
+    body: JSON.stringify({
+      identifier: identifier.trim(),
+      password,
+      remember: !!remember
+    })
+  });
+
+  const result = await response.json().catch(() => ({}));
+
+  if (!response.ok) {
+    const validationErrors = result.errors
+      ? Object.values(result.errors).flat()
+      : [];
+
+    throw new Error(
+      validationErrors[0] ||
+      result.message ||
+      'Login failed. Please check your credentials.'
+    );
+  }
+
+  // Save the Laravel-authenticated user for frontend display.
+  Session.set(result, remember);
+
+  return result;
+},
 
       register(data) {
         // INTEGRATION: POST /register (Laravel validation + hashed password)
