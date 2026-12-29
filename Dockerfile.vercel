@@ -1,0 +1,28 @@
+
+FROM dunglas/frankenphp:1-php8.3-bookworm
+
+RUN install-php-extensions intl zip
+
+COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+
+WORKDIR /app
+
+COPY . .
+
+RUN composer install \
+    --no-dev \
+    --no-interaction \
+    --prefer-dist \
+    --optimize-autoloader \
+    --no-scripts \
+    --ignore-platform-req=ext-oci8 \
+    && php artisan package:discover --ansi \
+    && chown -R www-data:www-data storage bootstrap/cache
+
+COPY Caddyfile /etc/frankenphp/Caddyfile
+
+ENV APP_ENV=production
+ENV APP_DEBUG=false
+ENV LOG_CHANNEL=stderr
+
+CMD ["frankenphp", "run", "--config", "/etc/frankenphp/Caddyfile"]
