@@ -21,7 +21,8 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
-        // The frontend expects bare payloads, not { data: ... } envelopes.
-        JsonResource::withoutWrapping();
+        if (app()->environment('production')) {
+            \Illuminate\Support\Facades\URL::forceScheme('https');
+        }
     }
 }
