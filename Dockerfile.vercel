@@ -8,6 +8,7 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 WORKDIR /app
 
 COPY . .
+COPY assets/ /app/public/assets/
 
 RUN composer install \
     --no-dev \
