@@ -625,8 +625,12 @@
     const session = Api.auth.current();
 
     if (layout === 'student' || layout === 'admin') {
-      if (!session || session.role !== layout) { window.location.replace('/admin/login'); return; }
-      const shell = $('.app-shell');
+      if (!session || session.role !== layout) {
+        window.location.replace(
+          layout === 'admin' ? '/admin/login' : '/student/login'
+        );
+        return;
+      } const shell = $('.app-shell');
       shell.classList.add('is-booting');
       $('#sidebar').innerHTML = renderSidebar(layout, page, session);
       $('#topbar').innerHTML = renderTopbar(layout, page, session);
