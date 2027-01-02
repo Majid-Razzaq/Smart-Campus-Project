@@ -107,7 +107,7 @@
      Login
      ================================================================== */
   function initLogin() {
-    if (redirectIfSignedIn()) return;
+    // See student.js initLogin — no localStorage-based auto-redirect.
     UI.bindLogin({ role: 'admin', demoId: 'admin@uni.edu.pk', demoPassword: 'Admin@123' });
   }
 

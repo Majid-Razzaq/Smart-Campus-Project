@@ -24,6 +24,9 @@ class SmokeTest extends TestCase
             ->assertJsonPath('role', 'student')
             ->assertJsonPath('userId', 'FA24-BSCS-112');
 
+        // The authenticated session must survive the login response and authorize the next page request.
+        $this->get('/student/dashboard')->assertOk();
+
         $this->postJson('/student/login', ['identifier' => 'FA24-BSCS-112', 'password' => 'wrong'])
             ->assertStatus(422);
     }

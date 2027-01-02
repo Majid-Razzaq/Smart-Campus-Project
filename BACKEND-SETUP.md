@@ -31,6 +31,41 @@ php artisan serve               # http://127.0.0.1:8000
 php artisan test                # smoke suite (runs on in-memory SQLite)
 ```
 
+## Vercel session configuration
+
+The student login is a Laravel session login, not a token login. Vercel instances
+can be replaced or scaled independently, so file sessions are not shared between
+requests. Keep sessions in the same cloud MySQL database as the application and
+use a stable application key across deployments.
+
+In **Vercel → Project → Settings → Environment Variables**, set these for the
+Production environment (and Preview too, if previews use real accounts):
+
+| Variable | Value |
+|---|---|
+| `SESSION_DRIVER` | `database` |
+| `SESSION_CONNECTION` | `mysql` (or omit to use `DB_CONNECTION`) |
+| `SESSION_TABLE` | `sessions` |
+| `SESSION_SECURE_COOKIE` | `true` |
+| `SESSION_SAME_SITE` | `lax` |
+| `SESSION_DOMAIN` | Leave unset for host-only cookies; do not set it to a Vercel preview hostname |
+| `APP_URL` | The exact canonical HTTPS origin used by students, e.g. `https://campus.example.edu` |
+| `APP_KEY` | One stable Laravel key, identical across all production instances/deployments |
+
+Also configure `DB_CONNECTION=mysql` and the Enzonic MySQL connection variables.
+Do not use `SESSION_DRIVER=file` or `array` in production. Apply migrations to
+the production database once (using the project's release/deployment workflow)
+so the `sessions` table exists; the migration is
+`database/migrations/2026_12_29_162845_create_sessions_table.php`. Then redeploy
+the Vercel project so the environment variables take effect. Do not run
+`migrate:fresh` against the live database.
+
+After deploying, check DevTools → Application → Cookies: `smartcampus_session`
+should be present for the exact hostname, with `Path=/`, `Secure`, and
+`SameSite=Lax`. A successful login should return `Set-Cookie`; the subsequent
+`GET /student/dashboard` request should send that cookie and return the dashboard
+(200), not a 302 to `/student/login`.
+
 Demo sign-ins (same as the static prototype):
 
 - Student: `FA24-BSCS-112` / `Student@123` (email also works)

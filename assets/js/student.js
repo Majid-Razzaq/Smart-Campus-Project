@@ -109,12 +109,12 @@
      Page 1 — Login & Registration
      ================================================================== */
   function initLogin() {
-    if (redirectIfSignedIn()) return;
+    // Do not auto-redirect from localStorage: if the server session failed to
+    // persist, Laravel sends us here, and a client-side redirect would loop.
     UI.bindLogin({ role: 'student', demoId: 'FA24-BSCS-112', demoPassword: 'Student@123' });
   }
 
   function initRegister() {
-    if (redirectIfSignedIn()) return;
     const form = $('#registerForm');
     const studentId = $('#studentId');
     UI.fillSelect($('#department'), programOptions(), 'Select your department');

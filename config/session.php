@@ -26,7 +26,8 @@ return [
 
     'domain' => env('SESSION_DOMAIN'),
 
-    'secure' => env('SESSION_SECURE_COOKIE'),
+    // Vercel serves HTTPS at the edge; keep the auth cookie HTTPS-only by default in production.
+    'secure' => env('SESSION_SECURE_COOKIE', env('APP_ENV') === 'production'),
 
     'http_only' => (bool) env('SESSION_HTTP_ONLY', true),
 

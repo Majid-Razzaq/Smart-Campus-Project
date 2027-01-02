@@ -11,6 +11,11 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__.'/../routes/console.php',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Vercel sits in front of the container; without this, Laravel sees
+        // plain HTTP, session cookies are not flagged Secure, and redirects
+        // are generated with http:// — both break the session round-trip.
+        $middleware->trustProxies(at: '*');
+
         // Unauthenticated page requests go to the matching portal's login page.
         $middleware->redirectGuestsTo(fn (Request $request) => $request->is('admin/*')
             ? '/admin/login'
