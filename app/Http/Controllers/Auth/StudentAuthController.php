@@ -15,6 +15,7 @@ use Illuminate\Validation\ValidationException;
 
 class StudentAuthController extends Controller
 {
+
     public function login(Request $request): JsonResponse
     {
         $data = $request->validate([
@@ -24,37 +25,36 @@ class StudentAuthController extends Controller
         ]);
 
         $identifier = strtolower(trim($data['identifier']));
+
         $student = Student::whereRaw('LOWER(email) = ?', [$identifier])
             ->orWhereRaw('LOWER(id) = ?', [$identifier])
             ->first();
 
         if (! $student || ! Hash::check($data['password'], $student->password)) {
-            throw ValidationException::withMessages(['identifier' => 'Incorrect student ID/email or password.']);
+            throw ValidationException::withMessages([
+                'identifier' => 'Incorrect student ID/email or password.',
+            ]);
         }
 
         if (! $student->isActive()) {
-            throw ValidationException::withMessages(['identifier' => 'This account is deactivated. Please contact the Student Affairs office.']);
+            throw ValidationException::withMessages([
+                'identifier' => 'This account is deactivated. Please contact the Student Affairs office.',
+            ]);
         }
 
-        Auth::guard('student')->login($student, (bool) ($data['remember'] ?? false));
+        Auth::guard('student')->login(
+            $student,
+            (bool) ($data['remember'] ?? false)
+        );
+
         $request->session()->regenerate();
+        $request->session()->save();
 
-        $response = response()->json(BootData::session($student));
-
-        $response->withCookie(cookie(
-            config('session.cookie'),
-            $request->session()->getId(),
-            config('session.lifetime'),
-            config('session.path'),
-            config('session.domain'),
-            (bool) config('session.secure'),
-            (bool) config('session.http_only'),
-            false,
-            config('session.same_site')
-        ));
-
-        return $response;
+        return response()->json(
+            BootData::session($student)
+        );
     }
+
 
     public function register(RegisterRequest $request): JsonResponse
     {
