@@ -39,7 +39,21 @@ class StudentAuthController extends Controller
         Auth::guard('student')->login($student, (bool) ($data['remember'] ?? false));
         $request->session()->regenerate();
 
-        return response()->json(BootData::session($student));
+        $response = response()->json(BootData::session($student));
+
+        $response->withCookie(cookie(
+            config('session.cookie'),
+            $request->session()->getId(),
+            config('session.lifetime'),
+            config('session.path'),
+            config('session.domain'),
+            (bool) config('session.secure'),
+            (bool) config('session.http_only'),
+            false,
+            config('session.same_site')
+        ));
+
+        return $response;
     }
 
     public function register(RegisterRequest $request): JsonResponse
